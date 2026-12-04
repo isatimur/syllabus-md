@@ -265,12 +265,12 @@ function grading(m) {
   return `<section class="blk grading"><h2>${esc(m.labels.grading)}</h2><div class="bar" role="img" aria-label="${esc(label)}">${bar}</div><ul class="legend">${legend}</ul></section>`;
 }
 
-function cover(m) {
+function cover(m, theme) {
   const about = m.description ? `<section class="blk about"><h2>${esc(m.labels.about)}</h2><div class="prose">${blocksToHtml(m.description)}</div></section>` : '';
   const outcomes = m.outcomes.length
     ? `<section class="blk outcomes"><h2>${esc(m.labels.outcomes)}</h2><ol>${m.outcomes.map((t) => `<li dir="auto">${inline(t)}</li>`).join('')}</ol></section>`
     : '';
-  return `<section class="sheet cover">${header(m)}<div class="cols"><div class="main" data-clip>${about}${outcomes}${grading(m)}</div><aside class="side" data-clip>${who(m)}${meets(m)}${keyDates(m)}${materials(m)}</aside></div>${footer(m)}</section>`;
+  return `<section class="sheet cover">${header(m)}<div class="cols"><div class="main" data-clip>${about}${outcomes}${grading(m)}${theme.materialsInMain ? materials(m) : ''}</div><aside class="side" data-clip>${who(m)}${meets(m)}${keyDates(m)}${theme.materialsInMain ? '' : materials(m)}</aside></div>${footer(m)}</section>`;
 }
 
 function glance(m) {
@@ -312,7 +312,7 @@ function flowSheet(m) {
 }
 
 function doc(m, theme, { glance: withGlance, preview = false } = {}) {
-  return `<div class="doc theme-${theme.id}"${preview ? ' data-preview' : ''} data-page="${esc(m.labels.page)}" data-of="${esc(m.labels.of)}">${withGlance ? glance(m) : ''}${cover(m)}${flowSheet(m)}</div>`;
+  return `<div class="doc theme-${theme.id}"${preview ? ' data-preview' : ''} data-page="${esc(m.labels.page)}" data-of="${esc(m.labels.of)}">${withGlance ? glance(m) : ''}${cover(m, theme)}${flowSheet(m)}</div>`;
 }
 
 function page({ m, themes, paper, body, webfonts }) {
