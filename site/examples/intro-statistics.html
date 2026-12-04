@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STAT 101 · Introduction to Statistics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;family=Noto+Naskh+Arabic:wght@400;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--w:210mm;--h:297mm;--k:1.0000}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;padding:36px 16px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.doc{display:flex;flex-direction:column;align-items:center;gap:30px}
+.sheet{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * var(--fs, 9.4) * 1pt);line-height:1.42;overflow-wrap:anywhere;
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.18)}
+.sheet h1,.sheet h2,.sheet p,.sheet ul,.sheet ol,.sheet dl{margin:0}
+.sheet ul,.sheet ol{list-style:none}
+.hd{flex:none}
+.cols{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.main,.side{min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.main{justify-content:space-between}
+.blk{min-width:0}
+.blk p+p,.blk p+ul,.blk ul+p,.blk p+ol{margin-top:.6em}
+.blk dd{min-width:0;margin:0 0 .5em}
+.blk dd:last-child{margin-bottom:0}
+.ft{flex:none;display:flex;justify-content:space-between;gap:1em;align-items:baseline}
+.flow-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.flow-body .part+.part{margin-top:1.3em}
+.running{flex:none;display:flex;justify-content:space-between;gap:1em}
+.bar{display:flex;overflow:hidden}
+.seg{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap;color:var(--bar-ink,#fff);font-weight:700}
+.seg:nth-child(6n+1),.legend li:nth-child(6n+1) .sw{background:var(--c1)}
+.seg:nth-child(6n+2),.legend li:nth-child(6n+2) .sw{background:var(--c2)}
+.seg:nth-child(6n+3),.legend li:nth-child(6n+3) .sw{background:var(--c3)}
+.seg:nth-child(6n+4),.legend li:nth-child(6n+4) .sw{background:var(--c4)}
+.seg:nth-child(6n+5),.legend li:nth-child(6n+5) .sw{background:var(--c5)}
+.seg:nth-child(6n+6),.legend li:nth-child(6n+6) .sw{background:var(--c6)}
+.legend{display:grid;gap:.28em 1.2em}
+.legend li{display:grid;grid-template-columns:auto 1fr auto;column-gap:.6em;align-items:baseline;align-content:start}
+.legend .sw{width:.8em;height:.8em;align-self:start;margin-top:.3em;display:block}
+.legend .det{grid-column:2 / 4;color:var(--muted);font-size:.88em}
+.kd li{display:grid;grid-template-columns:3.2em 1fr;column-gap:.7em;align-items:center}
+.kd time{white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1}
+.kd .lb{min-width:0}
+.kd .wd{display:block;color:var(--muted);font-size:.86em}
+table.sched{width:100%;border-collapse:collapse;table-layout:fixed}
+table.sched th,table.sched td{text-align:start;vertical-align:top;font-weight:inherit}
+table.sched col.c-wk{width:9%}
+table.sched col.c-dt{width:10%}
+table.sched col.c-tp{width:32%}
+table.sched col.c-rd{width:29%}
+table.sched col.c-du{width:22%}
+table.sched.nodates col.c-tp{width:40%}
+table.sched.nord col.c-tp{width:46%}
+table.sched.nodue col.c-rd{width:42%}
+table.sched.nodates.nord col.c-tp{width:70%}
+table.sched li+li{margin-top:.22em}
+table.sched .dd{display:block;color:var(--muted);font-size:.9em}
+.pols{display:grid;grid-template-columns:1fr 1fr;gap:1em 1.8em}
+.pols article{min-width:0}
+.pols h3{margin:0 0 .25em;font-size:1em}
+.pols p+p{margin-top:.4em}
+.wk-list li{display:grid;grid-template-columns:2.2em 1fr auto;column-gap:.5em;align-items:baseline}
+.wk-list .dt{color:var(--muted);font-size:.9em;white-space:nowrap}
+.g-grid{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.g-grid>*{min-height:0;overflow:hidden}
+.g-right>.blk+.blk{margin-top:1.5em}
+.glance .wk-list.cols2{column-count:2;column-gap:1.6em}
+.glance .wk-list.cols2 li{break-inside:avoid}
+.glance .wk-list .tp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.glance .legend .det{display:none}
+html[dir=rtl] .sheet *{letter-spacing:normal !important;text-transform:none !important}
+.doc[data-preview]{zoom:.5;flex-direction:row;align-items:flex-start;gap:18px}
+.preview-row{display:flex;flex-wrap:wrap;gap:44px;justify-content:center;align-items:flex-start}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--w)}
+  body{background:none;padding:0;min-height:0;zoom:1 !important}
+  .doc{display:block}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always}
+  .doc>.sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-press{--ink:#1b1a2a;--paper:#fff;--muted:#6b6879;--rule:#d3d0da;--accent:#7b1e2e;--fs:9.5;--bar-ink:#fff;
+  --c1:#7b1e2e;--c2:#2d4a66;--c3:#8a6d2f;--c4:#3f6a52;--c5:#5a4778;--c6:#6b7482}
+.theme-press .sheet{background:var(--paper);color:var(--ink);font-family:"Source Serif 4","Noto Naskh Arabic",Georgia,"Times New Roman",serif;
+  padding:calc(var(--k)*15mm) calc(var(--k)*17mm) calc(var(--k)*9mm)}
+.theme-press .hd{text-align:center;padding-bottom:calc(var(--k)*5.5mm)}
+.theme-press .kick{display:flex;justify-content:center;gap:1.1em;font:700 .76em/1 "Libre Caslon Text",Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:1.3em}
+.theme-press .kick .term::before{content:"\2022";margin-inline-end:1.1em;color:var(--muted)}
+.theme-press h1{font:400 3.05em/1.06 "Libre Caslon Text",Georgia,serif;letter-spacing:-.012em;text-wrap:balance}
+.theme-press .inst{font-style:italic;color:var(--muted);margin-top:.7em;font-size:1.08em}
+.theme-press .orn{display:block;height:.3em;margin-top:calc(var(--k)*5mm);border-top:2.2pt solid var(--ink);border-bottom:.6pt solid var(--ink)}
+.theme-press .badge{display:inline-block;margin-top:1em;font:700 .74em/1 "Libre Caslon Text",serif;letter-spacing:.24em;text-transform:uppercase;color:var(--accent)}
+.theme-press .cols{grid-template-columns:minmax(0,1fr) calc(var(--k)*55mm);column-gap:calc(var(--k)*8mm);margin-top:calc(var(--k)*6mm)}
+.theme-press .main{gap:1.5em}
+.theme-press .side{gap:1.35em;border-inline-start:.6pt solid var(--rule);padding-inline-start:calc(var(--k)*6mm)}
+.theme-press .blk h2,.theme-press .part h2{font:700 .72em/1 "Libre Caslon Text",Georgia,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);padding-bottom:.7em;margin-bottom:.95em;border-bottom:.6pt solid var(--rule)}
+.theme-press .prose{font-size:1.02em;line-height:1.5;hyphens:auto}
+.theme-press .prose p:first-child{font-size:1.07em}
+.theme-press .outcomes ol{counter-reset:o}
+.theme-press .outcomes li{counter-increment:o;position:relative;padding-inline-start:2em;line-height:1.4}
+.theme-press .outcomes li+li{margin-top:.5em}
+.theme-press .outcomes li::before{content:counter(o);position:absolute;inset-inline-start:0;top:-.08em;font:italic 400 1.3em/1 "Libre Caslon Text",Georgia,serif;color:var(--accent);width:1.2em;text-align:center}
+.theme-press .bar{height:calc(var(--k)*8mm);margin-bottom:1.1em}
+.theme-press .seg{font:700 .86em/1 "Libre Caslon Text",serif;border-inline-end:1.2pt solid var(--paper)}
+.theme-press .seg:last-child{border-inline-end:0}
+.theme-press .legend{grid-template-columns:1fr 1fr}
+.theme-press .legend .nm{font-weight:600}
+.theme-press .legend .pc{font-family:"Libre Caslon Text",serif;font-size:.95em}
+.theme-press .who .nm{font:400 1.32em/1.15 "Libre Caslon Text",Georgia,serif}
+.theme-press .who .role,.theme-press .meets dd.wide{font-style:italic;color:var(--muted)}
+.theme-press .who dl,.theme-press .meets dl{margin-top:.8em;row-gap:.45em}
+.theme-press dt{font:700 .7em/1.6"Libre Caslon Text",serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.theme-press .meets dd.wide{font-size:1.02em;color:var(--ink);font-style:normal}
+.theme-press .kd{display:grid;gap:.75em}
+.theme-press .kd time{border-inline-end:.6pt solid var(--rule);padding-inline-end:.7em;margin-inline-end:.15em}
+.theme-press .kd .mo{font:700 .66em/1 "Libre Caslon Text",serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.theme-press .kd .dy{font:400 1.7em/1.05 "Libre Caslon Text",serif}
+.theme-press .kd .lb{line-height:1.3}
+.theme-press .more{margin-top:.8em;font-style:italic;color:var(--muted);font-size:.9em}
+.theme-press .mats li{padding-inline-start:1em;position:relative;line-height:1.35}
+.theme-press .mats li+li{margin-top:.45em}
+.theme-press .mats li::before{content:"\2014";position:absolute;inset-inline-start:0;color:var(--accent)}
+.theme-press .ft{margin-top:calc(var(--k)*3mm);padding-top:.8em;border-top:.6pt solid var(--rule);font:400 .78em/1 "Libre Caslon Text",serif;letter-spacing:.1em;color:var(--muted)}
+.theme-press .running{font:400 .78em/1 "Libre Caslon Text",serif;letter-spacing:.1em;color:var(--muted);padding-bottom:.9em;margin-bottom:calc(var(--k)*5mm);border-bottom:.6pt solid var(--rule)}
+.theme-press table.sched{font-size:.97em}
+.theme-press table.sched thead th{font:700 .7em/1 "Libre Caslon Text",serif;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);padding:0 .8em .8em 0;border-bottom:1.8pt solid var(--ink)}
+.theme-press table.sched tbody th,.theme-press table.sched tbody td{padding:.8em .8em .8em 0;border-bottom:.5pt solid var(--rule)}
+.theme-press table.sched .n{font:italic 400 1.6em/1 "Libre Caslon Text",serif;color:var(--accent)}
+.theme-press table.sched .tp{font-weight:600;line-height:1.3}
+.theme-press table.sched .c-dt{color:var(--muted);font-size:.92em;white-space:nowrap}
+.theme-press table.sched .c-rd{font-style:italic;color:#3c3a4a;font-size:.95em}
+.theme-press table.sched .c-du li{line-height:1.3}
+.theme-press table.sched .c-du .key .it{font-weight:700;color:var(--accent)}
+.theme-press table.sched tr.brk td{background:#f5f3f7;font-style:italic;color:var(--muted)}
+.theme-press .pols{gap:1.3em 2em}
+.theme-press .pols h3{font:700 .86em/1.2 "Libre Caslon Text",serif;letter-spacing:.04em;margin-bottom:.4em;color:var(--accent)}
+.theme-press .pols p{line-height:1.45}
+.theme-press .g-grid{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);column-gap:calc(var(--k)*9mm);margin-top:calc(var(--k)*6mm)}
+.theme-press .g-left{display:flex;flex-direction:column;gap:1.4em}
+.theme-press .wk-list li{padding:.42em 0;border-bottom:.5pt solid var(--rule)}
+.theme-press .wk-list .n{font:italic 400 1.15em/1 "Libre Caslon Text",serif;color:var(--accent)}
+.theme-press .wk-list .brk{color:var(--muted);font-style:italic}
+
+</style>
+</head>
+<body>
+<div class="doc theme-press" data-page="Page" data-of="of"><section class="sheet cover"><header class="hd"><p class="kick"><span class="code" dir="auto">STAT 101</span><span class="term" dir="auto">Autumn 2027</span></p><h1 dir="auto">Introduction to Statistics</h1><p class="inst" dir="auto">Marlowe College</p><span class="orn" aria-hidden="true"></span></header><div class="cols"><div class="main" data-clip><section class="blk about"><h2>About this course</h2><div class="prose"><p dir="auto">Statistics is the craft of learning from data without fooling yourself. In this course you will ask a clear question, collect or read data that can answer it, and say how sure you are.</p><p dir="auto">We work with small, real-looking data sets and plain language. You will use a spreadsheet or R. You need no earlier statistics, and you do not need to love maths.</p></div></section><section class="blk outcomes"><h2>What you will learn</h2><ol><li dir="auto">Describe a data set with the right numbers and the right picture.</li><li dir="auto">Explain probability as a long-run frequency, and use it to reason about risk.</li><li dir="auto">Build and read a confidence interval, and say what it does not tell you.</li><li dir="auto">Run a hypothesis test and report the result in a sentence a friend would follow.</li><li dir="auto">Judge whether a study design can support its claim.</li></ol></section><section class="blk grading"><h2>How you are graded</h2><div class="bar" role="img" aria-label="Problem sets 25%, Quiz 5%, Midterm exam 20%, Project 20%, Final exam 25%, Participation 5%"><span class="seg" style="flex:25 1 0%"><span class="v">25</span></span><span class="seg" style="flex:5 1 0%"><span class="v">5</span></span><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span><span class="seg" style="flex:25 1 0%"><span class="v">25</span></span><span class="seg" style="flex:5 1 0%"><span class="v">5</span></span></div><ul class="legend"><li><span class="sw"></span><span class="nm" dir="auto">Problem sets</span><span class="pc">25%</span><span class="det" dir="auto">Four sets, equal weight</span></li><li><span class="sw"></span><span class="nm" dir="auto">Quiz</span><span class="pc">5%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Midterm exam</span><span class="pc">20%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Project</span><span class="pc">20%</span><span class="det" dir="auto">Proposal 5, report 15</span></li><li><span class="sw"></span><span class="nm" dir="auto">Final exam</span><span class="pc">25%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Participation</span><span class="pc">5%</span></li></ul></section></div><aside class="side" data-clip><section class="blk who"><h2>Instructor</h2><p class="nm" dir="auto">Dr Mara Okafor</p><p class="role" dir="auto">Senior Lecturer in Statistics</p><dl><dt>Email</dt><dd dir="auto">mokafor@example.edu</dd><dt>Office</dt><dd dir="auto">Hale Building, room 214</dd><dt>Office hours</dt><dd dir="auto">Tuesday and Thursday, 14:00 to 15:30</dd></dl></section><section class="blk meets"><h2>Meets</h2><dl><dd class="wide" dir="auto">Monday and Wednesday, 10:00 to 11:15, Hale Building room 3</dd><dt>Credits</dt><dd dir="auto">4 credits</dd><dt>Prerequisites</dt><dd dir="auto">High-school algebra</dd></dl></section><section class="blk dates"><h2>Key dates</h2><ul class="kd"><li><time datetime="2027-10-15" class="cal"><span class="mo">Oct</span><span class="dy">15</span></time><span class="lb"><span dir="auto">Quiz 1</span><span class="wd">Fri</span></span></li><li><time datetime="2027-10-22" class="cal"><span class="mo">Oct</span><span class="dy">22</span></time><span class="lb"><span dir="auto">Midterm exam</span><span class="wd">Fri</span></span></li><li><time datetime="2027-11-01" class="cal"><span class="mo">Nov</span><span class="dy">1</span></time><span class="lb"><span dir="auto">Reading week begins</span><span class="wd">Mon</span></span></li><li><time datetime="2027-11-26" class="cal"><span class="mo">Nov</span><span class="dy">26</span></time><span class="lb"><span dir="auto">Project proposal</span><span class="wd">Fri</span></span></li><li><time datetime="2027-12-10" class="cal"><span class="mo">Dec</span><span class="dy">10</span></time><span class="lb"><span dir="auto">Project report</span><span class="wd">Fri</span></span></li><li><time datetime="2027-12-16" class="cal"><span class="mo">Dec</span><span class="dy">16</span></time><span class="lb"><span dir="auto">Final exam</span><span class="wd">Thu</span></span></li></ul></section><section class="blk mats"><h2>Materials</h2><ul><li dir="auto">Course notes, a free PDF on the course site</li><li dir="auto">A calculator, or a spreadsheet program</li><li dir="auto">R is optional; we teach the few commands you need</li></ul></section></aside></div><footer class="ft"><span class="ft-l" dir="auto">STAT 101 · Autumn 2027</span><span class="pg"></span></footer></section><section class="sheet flow" data-h-sched="Week by week" data-h-sched-cont="Week by week, continued" data-h-pol="Course policies" data-h-pol-cont="Course policies, continued"><div class="running"><span dir="auto">STAT 101 · Introduction to Statistics</span><span dir="auto">Autumn 2027</span></div><div class="flow-body" data-clip><div class="part sched"><h2>Week by week</h2><table class="sched"><colgroup><col class="c-wk"><col class="c-dt"><col class="c-tp"><col class="c-rd"><col class="c-du"></colgroup><thead><tr><th scope="col">Week</th><th scope="col">Starts</th><th scope="col">Topic</th><th scope="col">Readings</th><th scope="col">Due</th></tr></thead><tbody><tr class="wk"><th class="c-wk" scope="row"><span class="n">1</span></th><td class="c-dt">Sep 6</td><td class="c-tp"><span class="tp" dir="auto">Data, variables and good questions</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 1</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">2</span></th><td class="c-dt">Sep 13</td><td class="c-tp"><span class="tp" dir="auto">Describing one variable, centre and spread</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 2</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">3</span></th><td class="c-dt">Sep 20</td><td class="c-tp"><span class="tp" dir="auto">Pictures of data</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 3</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Problem set 1</span><time class="dd" datetime="2027-09-24">Fri, Sep 24</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">4</span></th><td class="c-dt">Sep 27</td><td class="c-tp"><span class="tp" dir="auto">Probability as long-run frequency</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 4</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">5</span></th><td class="c-dt">Oct 4</td><td class="c-tp"><span class="tp" dir="auto">Conditional probability and Bayes&#39; rule</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 5</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Problem set 2</span><time class="dd" datetime="2027-10-08">Fri, Oct 8</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">6</span></th><td class="c-dt">Oct 11</td><td class="c-tp"><span class="tp" dir="auto">The normal curve</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 6</li></ul></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Quiz 1</span><time class="dd" datetime="2027-10-15">Fri, Oct 15</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">7</span></th><td class="c-dt">Oct 18</td><td class="c-tp"><span class="tp" dir="auto">Sampling and the central limit theorem</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 7</li></ul></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Midterm exam</span><time class="dd" datetime="2027-10-22">Fri, Oct 22</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">8</span></th><td class="c-dt">Oct 25</td><td class="c-tp"><span class="tp" dir="auto">Confidence intervals</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 8</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Problem set 3</span><time class="dd" datetime="2027-10-29">Fri, Oct 29</time></li></ul></td></tr><tr class="wk brk"><th class="c-wk" scope="row"><span class="n">9</span></th><td class="c-dt">Nov 1</td><td class="c-tp" colspan="3"><span class="tp" dir="auto">Reading week. No class.</span></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">10</span></th><td class="c-dt">Nov 8</td><td class="c-tp"><span class="tp" dir="auto">Hypothesis tests for one sample</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 9</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">11</span></th><td class="c-dt">Nov 15</td><td class="c-tp"><span class="tp" dir="auto">Comparing two groups</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 10</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Problem set 4</span><time class="dd" datetime="2027-11-19">Fri, Nov 19</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">12</span></th><td class="c-dt">Nov 22</td><td class="c-tp"><span class="tp" dir="auto">Correlation and regression</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 11</li></ul></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Project proposal</span><time class="dd" datetime="2027-11-26">Fri, Nov 26</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">13</span></th><td class="c-dt">Nov 29</td><td class="c-tp"><span class="tp" dir="auto">Designing a fair study</span></td><td class="c-rd"><ul><li dir="auto">Course notes ch. 12</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">14</span></th><td class="c-dt">Dec 6</td><td class="c-tp"><span class="tp" dir="auto">Review and project fair</span></td><td class="c-rd"></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Project report</span><time class="dd" datetime="2027-12-10">Fri, Dec 10</time></li></ul></td></tr></tbody></table></div><div class="part pol"><h2>Course policies</h2><div class="pols"><article><h3 dir="auto">Late work</h3><p dir="auto">A problem set loses 10 percent for each day it is late. If life gets in the way, write to me <strong>before</strong> the deadline and we will make a plan.</p></article><article><h3 dir="auto">Working together</h3><p dir="auto">Talk to each other about the ideas. Write your own answers and name anyone who helped. Copied work earns zero and goes to the college office.</p></article><article><h3 dir="auto">Access and support</h3><p dir="auto">If you need extra time, a different format, or a quiet room, tell me in the first two weeks. The college access office will help us set it up.</p></article><article><h3 dir="auto">Attendance</h3><p dir="auto">Come when you can. The first two weeks matter most, because later ideas build on them. If you must miss a class, use the notes and visit office hours.</p></article></div></div></div><footer class="ft"><span class="ft-l" dir="auto">STAT 101 · Autumn 2027</span><span class="pg"></span></footer></section></div>
+<script>(function(){
+var models=new Map();
+function q(r,s){return r.querySelector(s)}
+function qa(r,s){return Array.prototype.slice.call(r.querySelectorAll(s))}
+function clipped(el){return el.scrollHeight>el.clientHeight+1}
+function sheetClipped(s){if(clipped(s))return true;return qa(s,'[data-clip]').some(clipped)}
+function capture(doc){
+  var tpl=q(doc,'.sheet.flow');if(!tpl)return null;
+  var table=q(tpl,'table.sched');
+  var blank=tpl.cloneNode(true);q(blank,'.flow-body').innerHTML='';
+  var m={blank:blank.outerHTML,h:{s:tpl.dataset.hSched,sc:tpl.dataset.hSchedCont,p:tpl.dataset.hPol,pc:tpl.dataset.hPolCont},
+    thead:table?q(table,'colgroup').outerHTML+q(table,'thead').outerHTML:'',tcls:table?table.className:'',rows:table?qa(table,'tbody tr'):[],pols:qa(tpl,'.pols > *')};
+  tpl.remove();return m;
+}
+function part(cls,head){var p=document.createElement('div');p.className='part '+cls;var h=document.createElement('h2');h.textContent=head;p.appendChild(h);return p}
+function build(doc,m){
+  qa(doc,'.sheet.flow').forEach(function(s){s.remove()});
+  var bad=false,cur,tb,pp,pg,polPlaced=0;
+  function sheet(){doc.insertAdjacentHTML('beforeend',m.blank);cur=doc.lastElementChild;cur.body=q(cur,'.flow-body')}
+  function startSched(cont){var p=part('sched',cont?m.h.sc:m.h.s);p.insertAdjacentHTML('beforeend','<table class="'+m.tcls+'">'+m.thead+'<tbody></tbody></table>');cur.body.appendChild(p);tb=q(p,'tbody')}
+  function startPol(cont){pp=part('pol',cont?m.h.pc:m.h.p);pg=document.createElement('div');pg.className='pols';pp.appendChild(pg);cur.body.appendChild(pp)}
+  sheet();
+  if(m.rows.length){
+    startSched(false);
+    m.rows.forEach(function(r){
+      var row=r.cloneNode(true);tb.appendChild(row);
+      if(clipped(cur.body)){
+        if(tb.children.length>1){tb.removeChild(row);sheet();startSched(true);tb.appendChild(row);if(clipped(cur.body))bad=true}
+        else bad=true;
+      }
+    });
+  }
+  if(m.pols.length){
+    startPol(false);
+    m.pols.forEach(function(p){
+      var el=p.cloneNode(true);pg.appendChild(el);
+      if(clipped(cur.body)){
+        pg.removeChild(el);
+        var first=polPlaced===0;
+        if(first&&cur.body.children.length>1){pp.remove();sheet();startPol(false)}
+        else if(!first){sheet();startPol(true)}
+        pg.appendChild(el);
+        if(clipped(cur.body))bad=true;
+      }
+      polPlaced++;
+    });
+  }
+  return bad;
+}
+function shrink(s){
+  var k=1;s.style.setProperty('--scale','1');
+  if(!sheetClipped(s)&&!s.classList.contains('glance')){
+    while(k<1.2){var n=Math.round((k+0.02)*100)/100;s.style.setProperty('--scale',String(n));if(sheetClipped(s)){s.style.setProperty('--scale',String(k));break}k=n}
+  }
+  while(sheetClipped(s)&&k>0.56){k=Math.round((k-0.03)*100)/100;s.style.setProperty('--scale',String(k))}
+  s.setAttribute('data-scale',String(k));return !sheetClipped(s);
+}
+function fit(){
+  document.body.style.zoom='';
+  var bad=0,total=0;
+  qa(document,'.doc').forEach(function(doc){
+    if(!models.has(doc))models.set(doc,capture(doc));
+    qa(doc,'.sheet.cover, .sheet.glance').forEach(function(s){if(!shrink(s))bad++});
+    var m=models.get(doc);
+    if(m&&build(doc,m))bad++;
+    if(doc.hasAttribute('data-preview')){
+      var flows=qa(doc,'.sheet.flow');flows.slice(1).forEach(function(s){s.remove()});
+      qa(doc,'.sheet.glance').forEach(function(s){s.remove()});
+    }
+    var sheets=qa(doc,'.sheet');total+=sheets.length;
+    sheets.forEach(function(s,i){var p=q(s,'.pg');if(p)p.textContent=doc.dataset.page+' '+(i+1)+' '+doc.dataset.of+' '+sheets.length});
+    qa(doc,'.sheet.flow').forEach(function(s){s.setAttribute('data-scale','1');if(sheetClipped(s))bad++});
+    doc.setAttribute('data-pages',String(sheets.length));
+  });
+  document.documentElement.setAttribute('data-pages',String(total));
+  document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');
+  var sh=q(document,'.sheet');
+  if(sh&&!window.matchMedia('print').matches&&!q(document,'.doc[data-preview]')){var need=sh.offsetWidth+32;if(need>innerWidth)document.body.style.zoom=String(innerWidth/need)}
+}
+fit();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+addEventListener('load',fit);addEventListener('beforeprint',fit);addEventListener('resize',function(){document.body.style.zoom='';fit()});
+})();</script>
+</body>
+</html>

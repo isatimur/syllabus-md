@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//syllabus-md//syllabus-md//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PY-01 Python Foundations Bootcamp
+BEGIN:VEVENT
+UID:py-01-2028-02-11-project-1-hello-cli@syllabus-md.example
+DTSTAMP:20280211T000000Z
+DTSTART;VALUE=DATE:20280211
+DTEND;VALUE=DATE:20280212
+SUMMARY:Project 1 · Hello CLI (PY-01)
+DESCRIPTION:Python Foundations Bootcamp\nWeek 1: Setup\, the shell and firs
+ t scripts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:py-01-2028-02-18-project-2-unit-converter@syllabus-md.example
+DTSTAMP:20280218T000000Z
+DTSTART;VALUE=DATE:20280218
+DTEND;VALUE=DATE:20280219
+SUMMARY:Project 2 · Unit converter (PY-01)
+DESCRIPTION:Python Foundations Bootcamp\nWeek 2: Functions\, scope and `pyt
+ est`
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:py-01-2028-02-25-project-3-word-counter@syllabus-md.example
+DTSTAMP:20280225T000000Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:Project 3 · Word counter (PY-01)
+DESCRIPTION:Python Foundations Bootcamp\nWeek 3: Lists\, dicts and iteratio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:py-01-2028-03-03-project-4-log-parser@syllabus-md.example
+DTSTAMP:20280303T000000Z
+DTSTART;VALUE=DATE:20280303
+DTEND;VALUE=DATE:20280304
+SUMMARY:Project 4 · Log parser (PY-01)
+DESCRIPTION:Python Foundations Bootcamp\nWeek 4: Files\, errors and the sta
+ ndard library
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:py-01-2028-03-10-project-5-inventory@syllabus-md.example
+DTSTAMP:20280310T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:Project 5 · Inventory (PY-01)
+DESCRIPTION:Python Foundations Bootcamp\nWeek 5: Classes and small designs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:py-01-2028-03-17-project-6-weather-tool@syllabus-md.example
+DTSTAMP:20280317T000000Z
+DTSTART;VALUE=DATE:20280317
+DTEND;VALUE=DATE:20280318
+SUMMARY:Project 6 · Weather tool (PY-01)
+DESCRIPTION:Python Foundations Bootcamp\nWeek 6: HTTP\, JSON and APIs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:py-01-2028-03-24-capstone-proposal@syllabus-md.example
+DTSTAMP:20280324T000000Z
+DTSTART;VALUE=DATE:20280324
+DTEND;VALUE=DATE:20280325
+SUMMARY:Capstone proposal (PY-01)
+DESCRIPTION:Python Foundations Bootcamp\nWeek 7: Databases with `sqlite3`
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:py-01-2028-03-31-capstone-demo@syllabus-md.example
+DTSTAMP:20280331T000000Z
+DTSTART;VALUE=DATE:20280331
+DTEND;VALUE=DATE:20280401
+SUMMARY:Capstone demo (PY-01)
+DESCRIPTION:Python Foundations Bootcamp\nWeek 8: Capstone week and demo day
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

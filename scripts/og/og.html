@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Syllabus MD social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Figtree:wght@500;600&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: repeating-linear-gradient(0deg, transparent 0 47px, rgba(242,245,240,.05) 47px 48px), #16332d; color: #f2f5f0; font-family: "Figtree", system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 600 26px/1 "IBM Plex Mono", ui-monospace, monospace; color: #8fd3c4; }
+  .name::before { content: "▍"; color: #ffd94a; }
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 76px; line-height: 1.02; letter-spacing: -.02em; }
+  h1 mark { background: linear-gradient(transparent 58%, #ffd94a 58% 92%, transparent 92%); color: inherit; }
+  p { font-size: 29px; line-height: 1.32; color: #b9c9c1; max-width: 560px; }
+  .tags { font: 500 19px/1 "IBM Plex Mono", ui-monospace, monospace; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { border: 2px solid #8fd3c4; color: #f2f5f0; padding: 8px 12px; border-radius: 99px; }
+  .pg { position: absolute; width: 270px; border-radius: 3px; box-shadow: 0 2px 4px rgba(0,0,0,.3), 0 26px 50px rgba(0,0,0,.5); }
+  .a { left: 690px; top: 70px; transform: rotate(-6deg); }
+  .c { left: 1000px; top: 80px; transform: rotate(6deg); }
+  .b { left: 845px; top: 30px; z-index: 2; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">syllabus-md</div>
+    <h1>Syllabus MD</h1>
+    <p>Write a course outline in Markdown and get a syllabus students actually read.</p>
+    <div class="tags"><span>agent skill</span><span>5 themes</span><span>.ics export</span></div>
+  </div>
+  <img class="pg a" src="../../site/shots/python-bootcamp-cover.jpg" alt="">
+  <img class="pg c" src="../../site/shots/ceramics-studio-cover.jpg" alt="">
+  <img class="pg b" src="../../site/shots/intro-statistics-cover.jpg" alt="">
+</body>
+</html>

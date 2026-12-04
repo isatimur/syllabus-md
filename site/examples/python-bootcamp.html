@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PY-01 · Python Foundations Bootcamp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--w:210mm;--h:297mm;--k:1.0000}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;padding:36px 16px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.doc{display:flex;flex-direction:column;align-items:center;gap:30px}
+.sheet{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * var(--fs, 9.4) * 1pt);line-height:1.42;overflow-wrap:anywhere;
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.18)}
+.sheet h1,.sheet h2,.sheet p,.sheet ul,.sheet ol,.sheet dl{margin:0}
+.sheet ul,.sheet ol{list-style:none}
+.hd{flex:none}
+.cols{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.main,.side{min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.main{justify-content:space-between}
+.blk{min-width:0}
+.blk p+p,.blk p+ul,.blk ul+p,.blk p+ol{margin-top:.6em}
+.blk dd{min-width:0;margin:0 0 .5em}
+.blk dd:last-child{margin-bottom:0}
+.ft{flex:none;display:flex;justify-content:space-between;gap:1em;align-items:baseline}
+.flow-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.flow-body .part+.part{margin-top:1.3em}
+.running{flex:none;display:flex;justify-content:space-between;gap:1em}
+.bar{display:flex;overflow:hidden}
+.seg{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap;color:var(--bar-ink,#fff);font-weight:700}
+.seg:nth-child(6n+1),.legend li:nth-child(6n+1) .sw{background:var(--c1)}
+.seg:nth-child(6n+2),.legend li:nth-child(6n+2) .sw{background:var(--c2)}
+.seg:nth-child(6n+3),.legend li:nth-child(6n+3) .sw{background:var(--c3)}
+.seg:nth-child(6n+4),.legend li:nth-child(6n+4) .sw{background:var(--c4)}
+.seg:nth-child(6n+5),.legend li:nth-child(6n+5) .sw{background:var(--c5)}
+.seg:nth-child(6n+6),.legend li:nth-child(6n+6) .sw{background:var(--c6)}
+.legend{display:grid;gap:.28em 1.2em}
+.legend li{display:grid;grid-template-columns:auto 1fr auto;column-gap:.6em;align-items:baseline;align-content:start}
+.legend .sw{width:.8em;height:.8em;align-self:start;margin-top:.3em;display:block}
+.legend .det{grid-column:2 / 4;color:var(--muted);font-size:.88em}
+.kd li{display:grid;grid-template-columns:3.2em 1fr;column-gap:.7em;align-items:center}
+.kd time{white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1}
+.kd .lb{min-width:0}
+.kd .wd{display:block;color:var(--muted);font-size:.86em}
+table.sched{width:100%;border-collapse:collapse;table-layout:fixed}
+table.sched th,table.sched td{text-align:start;vertical-align:top;font-weight:inherit}
+table.sched col.c-wk{width:9%}
+table.sched col.c-dt{width:10%}
+table.sched col.c-tp{width:32%}
+table.sched col.c-rd{width:29%}
+table.sched col.c-du{width:22%}
+table.sched.nodates col.c-tp{width:40%}
+table.sched.nord col.c-tp{width:46%}
+table.sched.nodue col.c-rd{width:42%}
+table.sched.nodates.nord col.c-tp{width:70%}
+table.sched li+li{margin-top:.22em}
+table.sched .dd{display:block;color:var(--muted);font-size:.9em}
+.pols{display:grid;grid-template-columns:1fr 1fr;gap:1em 1.8em}
+.pols article{min-width:0}
+.pols h3{margin:0 0 .25em;font-size:1em}
+.pols p+p{margin-top:.4em}
+.wk-list li{display:grid;grid-template-columns:2.2em 1fr auto;column-gap:.5em;align-items:baseline}
+.wk-list .dt{color:var(--muted);font-size:.9em;white-space:nowrap}
+.g-grid{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.g-grid>*{min-height:0;overflow:hidden}
+.g-right>.blk+.blk{margin-top:1.5em}
+.glance .wk-list.cols2{column-count:2;column-gap:1.6em}
+.glance .wk-list.cols2 li{break-inside:avoid}
+.glance .wk-list .tp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.glance .legend .det{display:none}
+html[dir=rtl] .sheet *{letter-spacing:normal !important;text-transform:none !important}
+.doc[data-preview]{zoom:.5;flex-direction:row;align-items:flex-start;gap:18px}
+.preview-row{display:flex;flex-wrap:wrap;gap:44px;justify-content:center;align-items:flex-start}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--w)}
+  body{background:none;padding:0;min-height:0;zoom:1 !important}
+  .doc{display:block}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always}
+  .doc>.sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-terminal{--ink:#d6dfe9;--paper:#0b0f14;--panel:#121a24;--muted:#7f8da1;--rule:#243244;--accent:#7ee787;--amber:#ffb86b;--cyan:#6ad4ff;--fs:8.8;--bar-ink:#0b0f14;
+  --c1:#7ee787;--c2:#6ad4ff;--c3:#ffb86b;--c4:#ff7ab6;--c5:#b69cff;--c6:#f2e46d}
+.theme-terminal .sheet{background:var(--paper);color:var(--ink);font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;padding:calc(var(--k)*13mm) calc(var(--k)*14mm) calc(var(--k)*8mm);line-height:1.5}
+.theme-terminal .hd{background:var(--panel);border:1pt solid var(--rule);border-radius:calc(var(--k)*2.4mm);padding:calc(var(--k)*13mm) calc(var(--k)*8mm) calc(var(--k)*7mm);position:relative;margin-bottom:calc(var(--k)*6mm)}
+.theme-terminal .hd::before{content:"";position:absolute;inset-block-start:calc(var(--k)*4.4mm);inset-inline-start:calc(var(--k)*6mm);width:.9em;height:.9em;border-radius:50%;background:#ff5f57;box-shadow:1.6em 0 0 #febc2e,3.2em 0 0 #28c840}
+.theme-terminal .hd::after{content:"syllabus.md";position:absolute;inset-block-start:calc(var(--k)*4mm);inset-inline-end:calc(var(--k)*6mm);color:var(--muted);font-size:.82em}
+.theme-terminal .kick{display:flex;gap:1.2em;color:var(--muted);font-size:.9em;margin-bottom:.9em}
+.theme-terminal .kick::before{content:"//";color:var(--muted)}
+.theme-terminal .kick .code{color:var(--amber);font-weight:700}
+.theme-terminal h1{font:700 2.55em/1.12 "JetBrains Mono",monospace;letter-spacing:-.03em;text-wrap:balance}
+.theme-terminal h1::before{content:"$ ";color:var(--accent)}
+.theme-terminal h1::after{content:"";display:inline-block;width:.5em;height:.95em;margin-inline-start:.2em;background:var(--accent);vertical-align:-.12em}
+.theme-terminal .inst{margin-top:.9em;color:var(--cyan);font-size:.95em}
+.theme-terminal .inst::before{content:"# "}
+.theme-terminal .badge{display:inline-block;margin-top:.9em;border:1pt solid var(--accent);color:var(--accent);padding:.25em .8em;border-radius:.3em;font-size:.86em}
+.theme-terminal .cols{grid-template-columns:minmax(0,1fr) calc(var(--k)*56mm);column-gap:calc(var(--k)*7mm)}
+.theme-terminal .main{gap:1.45em}
+.theme-terminal .side{gap:1.3em}
+.theme-terminal .blk h2,.theme-terminal .part h2{font:700 1em/1.2 "JetBrains Mono",monospace;color:var(--accent);margin-bottom:.8em}
+.theme-terminal .blk h2::before,.theme-terminal .part h2::before{content:"## ";color:var(--muted);font-weight:400}
+.theme-terminal .prose{font-size:1.02em;line-height:1.55}
+.theme-terminal .prose code,.theme-terminal li code,.theme-terminal td code{background:#1b2634;color:var(--amber);padding:.08em .35em;border-radius:.25em}
+.theme-terminal .outcomes ol{counter-reset:o}
+.theme-terminal .outcomes li{counter-increment:o;position:relative;padding-inline-start:2.9em;line-height:1.42}
+.theme-terminal .outcomes li+li{margin-top:.5em}
+.theme-terminal .outcomes li::before{content:"[" counter(o) "]";position:absolute;inset-inline-start:0;color:var(--amber);font-weight:700}
+.theme-terminal .bar{height:calc(var(--k)*8mm);border-radius:.35em;gap:2pt;margin-bottom:1em}
+.theme-terminal .seg{font-weight:700;font-size:.95em;border-radius:.2em}
+.theme-terminal .legend{grid-template-columns:1fr 1fr;row-gap:.45em}
+.theme-terminal .legend .sw{border-radius:.15em}
+.theme-terminal .legend .pc{color:var(--accent);font-weight:700}
+.theme-terminal .who .nm{font-size:1.2em;font-weight:700;color:#fff}
+.theme-terminal .who .role{color:var(--muted)}
+.theme-terminal .who dl,.theme-terminal .meets dl{margin-top:.7em;row-gap:.35em;font-size:.94em}
+.theme-terminal dt{color:var(--muted)}
+.theme-terminal dt::after{content:":"}
+.theme-terminal .meets dd.wide{color:var(--amber);font-weight:500}
+.theme-terminal .kd{display:grid;gap:.5em}
+.theme-terminal .kd li{grid-template-columns:auto 1fr}
+.theme-terminal .kd time{flex-direction:row;gap:.4em;color:var(--accent);font-weight:700;min-width:4.4em;justify-content:flex-start}
+.theme-terminal .kd time::before{content:"["}
+.theme-terminal .kd time::after{content:"]"}
+.theme-terminal .kd .mo{text-transform:uppercase}
+.theme-terminal .kd .lb{line-height:1.3}
+.theme-terminal .kd .wd{display:none}
+.theme-terminal .more{margin-top:.7em;color:var(--muted)}
+.theme-terminal .mats li{padding-inline-start:1.5em;position:relative;line-height:1.38}
+.theme-terminal .mats li+li{margin-top:.4em}
+.theme-terminal .mats li::before{content:"+";position:absolute;inset-inline-start:0;color:var(--accent);font-weight:700}
+.theme-terminal .ft{margin-top:calc(var(--k)*3mm);padding-top:.9em;border-top:1pt dashed var(--rule);color:var(--muted);font-size:.84em}
+.theme-terminal .ft-l::before{content:"~/ ";color:var(--accent)}
+.theme-terminal .running{color:var(--muted);font-size:.84em;padding-bottom:.9em;border-bottom:1pt dashed var(--rule);margin-bottom:calc(var(--k)*5mm)}
+.theme-terminal .running span:first-child::before{content:"$ cat ";color:var(--accent)}
+.theme-terminal table.sched{font-size:.94em}
+.theme-terminal table.sched thead th{color:var(--muted);font-weight:500;font-size:.88em;padding:0 .8em .7em 0;border-bottom:1pt solid var(--rule);text-transform:lowercase}
+.theme-terminal table.sched tbody th,.theme-terminal table.sched tbody td{padding:.7em .8em .7em 0;border-bottom:1pt dashed var(--rule)}
+.theme-terminal table.sched .n{color:var(--accent);font-weight:700;font-size:1.05em}
+.theme-terminal table.sched .n::before{content:"w";color:var(--muted);font-weight:400}
+.theme-terminal table.sched .tp{font-weight:700;color:#fff;line-height:1.32}
+.theme-terminal table.sched .c-dt{color:var(--muted);white-space:nowrap}
+.theme-terminal table.sched .c-rd{color:#aab6c6;font-size:.94em}
+.theme-terminal table.sched .c-rd li::before{content:"> ";color:var(--muted)}
+.theme-terminal table.sched .c-du .it{color:var(--cyan)}
+.theme-terminal table.sched .c-du .key .it{color:var(--paper);background:var(--amber);padding:.05em .4em;border-radius:.2em;font-weight:700}
+.theme-terminal table.sched .dd{color:var(--muted);margin-top:.1em}
+.theme-terminal table.sched tr.brk td{color:var(--muted);font-style:italic}
+.theme-terminal .pols{gap:1.2em 1.8em}
+.theme-terminal .pols h3{font-size:.98em;color:var(--amber);margin-bottom:.4em}
+.theme-terminal .pols h3::before{content:"> ";color:var(--muted)}
+.theme-terminal .pols p{line-height:1.5;font-size:.96em}
+.theme-terminal .g-grid{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);column-gap:calc(var(--k)*7mm)}
+.theme-terminal .g-left{display:flex;flex-direction:column;gap:1.25em}
+.theme-terminal .wk-list li{padding:.32em 0;border-bottom:1pt dashed var(--rule);grid-template-columns:2.8em 1fr auto}
+.theme-terminal .wk-list .n{color:var(--accent);font-weight:700}
+.theme-terminal .wk-list .n::before{content:"w";color:var(--muted);font-weight:400}
+.theme-terminal .wk-list .brk{color:var(--muted)}
+
+</style>
+</head>
+<body>
+<div class="doc theme-terminal" data-page="Page" data-of="of"><section class="sheet cover"><header class="hd"><p class="kick"><span class="code" dir="auto">PY-01</span><span class="term" dir="auto">Winter 2028 cohort</span></p><h1 dir="auto">Python Foundations Bootcamp</h1><p class="inst" dir="auto">Northgate Code Workshop</p><span class="orn" aria-hidden="true"></span></header><div class="cols"><div class="main" data-clip><section class="blk about"><h2>About this course</h2><div class="prose"><p dir="auto">Eight weeks to write Python you can ship. Each week has one theme, one project and one code review. You write code every day and read other people&#39;s code every week.</p><p dir="auto">We use <code>python3</code>, <code>pytest</code> and <code>git</code> from day one. By week eight you will have built and demoed a small command-line app of your own.</p></div></section><section class="blk outcomes"><h2>What you will learn</h2><ol><li dir="auto">Write small, tested Python programs with functions and classes.</li><li dir="auto">Use <code>git</code> and pull requests for your daily work.</li><li dir="auto">Read a stack trace and fix the bug it points to.</li><li dir="auto">Call a web API and store the result in a file or a database.</li><li dir="auto">Review a teammate&#39;s code kindly and clearly.</li></ol></section><section class="blk grading"><h2>How you are graded</h2><div class="bar" role="img" aria-label="Weekly projects 40%, Code reviews 15%, Capstone 30%, Daily check-ins 15%"><span class="seg" style="flex:40 1 0%"><span class="v">40</span></span><span class="seg" style="flex:15 1 0%"><span class="v">15</span></span><span class="seg" style="flex:30 1 0%"><span class="v">30</span></span><span class="seg" style="flex:15 1 0%"><span class="v">15</span></span></div><ul class="legend"><li><span class="sw"></span><span class="nm" dir="auto">Weekly projects</span><span class="pc">40%</span><span class="det" dir="auto">Six projects, tests included</span></li><li><span class="sw"></span><span class="nm" dir="auto">Code reviews</span><span class="pc">15%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Capstone</span><span class="pc">30%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Daily check-ins</span><span class="pc">15%</span></li></ul></section></div><aside class="side" data-clip><section class="blk who"><h2>Instructor</h2><p class="nm" dir="auto">Tamsin Reyes</p><p class="role" dir="auto">Lead instructor</p><dl><dt>Email</dt><dd dir="auto">treyes@example.com</dd><dt>Office</dt><dd dir="auto">Lab 2, Northgate</dd><dt>Office hours</dt><dd dir="auto">Daily, 16:30 to 17:30</dd></dl></section><section class="blk meets"><h2>Meets</h2><dl><dd class="wide" dir="auto">Monday to Friday, 09:30 to 16:00, Lab 2</dd><dt>Credits</dt><dd dir="auto">8 weeks, full time</dd><dt>Prerequisites</dt><dd dir="auto">Comfort with a command line</dd></dl></section><section class="blk dates"><h2>Key dates</h2><ul class="kd"><li><time datetime="2028-03-24" class="cal"><span class="mo">Mar</span><span class="dy">24</span></time><span class="lb"><span dir="auto">Capstone proposal</span><span class="wd">Fri</span></span></li><li><time datetime="2028-03-31" class="cal"><span class="mo">Mar</span><span class="dy">31</span></time><span class="lb"><span dir="auto">Capstone demo</span><span class="wd">Fri</span></span></li></ul></section><section class="blk mats"><h2>Materials</h2><ul><li dir="auto">A laptop with Python 3.12 or newer</li><li dir="auto">A free account on a code host for your repositories</li><li dir="auto">Headphones for pair sessions</li></ul></section></aside></div><footer class="ft"><span class="ft-l" dir="auto">PY-01 · Winter 2028 cohort</span><span class="pg"></span></footer></section><section class="sheet flow" data-h-sched="Week by week" data-h-sched-cont="Week by week, continued" data-h-pol="Course policies" data-h-pol-cont="Course policies, continued"><div class="running"><span dir="auto">PY-01 · Python Foundations Bootcamp</span><span dir="auto">Winter 2028 cohort</span></div><div class="flow-body" data-clip><div class="part sched"><h2>Week by week</h2><table class="sched"><colgroup><col class="c-wk"><col class="c-dt"><col class="c-tp"><col class="c-rd"><col class="c-du"></colgroup><thead><tr><th scope="col">Week</th><th scope="col">Starts</th><th scope="col">Topic</th><th scope="col">Readings</th><th scope="col">Due</th></tr></thead><tbody><tr class="wk"><th class="c-wk" scope="row"><span class="n">1</span></th><td class="c-dt">Feb 7</td><td class="c-tp"><span class="tp" dir="auto">Setup, the shell and first scripts</span></td><td class="c-rd"><ul><li dir="auto">Python tutorial ch. 1 to 3</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Project 1 · Hello CLI</span><time class="dd" datetime="2028-02-11">Fri, Feb 11</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">2</span></th><td class="c-dt">Feb 14</td><td class="c-tp"><span class="tp" dir="auto">Functions, scope and <code>pytest</code></span></td><td class="c-rd"><ul><li dir="auto">Python tutorial ch. 4</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Project 2 · Unit converter</span><time class="dd" datetime="2028-02-18">Fri, Feb 18</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">3</span></th><td class="c-dt">Feb 21</td><td class="c-tp"><span class="tp" dir="auto">Lists, dicts and iteration</span></td><td class="c-rd"><ul><li dir="auto">Python tutorial ch. 5</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Project 3 · Word counter</span><time class="dd" datetime="2028-02-25">Fri, Feb 25</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">4</span></th><td class="c-dt">Feb 28</td><td class="c-tp"><span class="tp" dir="auto">Files, errors and the standard library</span></td><td class="c-rd"><ul><li dir="auto">Python tutorial ch. 7 and 8</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Project 4 · Log parser</span><time class="dd" datetime="2028-03-03">Fri, Mar 3</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">5</span></th><td class="c-dt">Mar 6</td><td class="c-tp"><span class="tp" dir="auto">Classes and small designs</span></td><td class="c-rd"><ul><li dir="auto">Python tutorial ch. 9</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Project 5 · Inventory</span><time class="dd" datetime="2028-03-10">Fri, Mar 10</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">6</span></th><td class="c-dt">Mar 13</td><td class="c-tp"><span class="tp" dir="auto">HTTP, JSON and APIs</span></td><td class="c-rd"><ul><li dir="auto">Workshop handout on calling an API</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Project 6 · Weather tool</span><time class="dd" datetime="2028-03-17">Fri, Mar 17</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">7</span></th><td class="c-dt">Mar 20</td><td class="c-tp"><span class="tp" dir="auto">Databases with <code>sqlite3</code></span></td><td class="c-rd"><ul><li dir="auto">Workshop handout on SQL in an hour</li></ul></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Capstone proposal</span><time class="dd" datetime="2028-03-24">Fri, Mar 24</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">8</span></th><td class="c-dt">Mar 27</td><td class="c-tp"><span class="tp" dir="auto">Capstone week and demo day</span></td><td class="c-rd"></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Capstone demo</span><time class="dd" datetime="2028-03-31">Fri, Mar 31</time></li></ul></td></tr></tbody></table></div><div class="part pol"><h2>Course policies</h2><div class="pols"><article><h3 dir="auto">Pairing</h3><p dir="auto">We pair on Wednesdays and Fridays. Swap the keyboard every 15 minutes. Say your thinking out loud.</p></article><article><h3 dir="auto">Using AI tools</h3><p dir="auto">You may ask an assistant to explain an error. Write your own project code. If you paste code from any source, link it in a comment.</p></article><article><h3 dir="auto">Late projects</h3><p dir="auto">Hand in on time for full marks. A project that is one day late keeps 80 percent. After that, bring it to the next code review.</p></article><article><h3 dir="auto">Conduct</h3><p dir="auto">Be kind in code review. Critique the code and never the person. Our code of conduct is on the wall and on the course page.</p></article></div></div></div><footer class="ft"><span class="ft-l" dir="auto">PY-01 · Winter 2028 cohort</span><span class="pg"></span></footer></section></div>
+<script>(function(){
+var models=new Map();
+function q(r,s){return r.querySelector(s)}
+function qa(r,s){return Array.prototype.slice.call(r.querySelectorAll(s))}
+function clipped(el){return el.scrollHeight>el.clientHeight+1}
+function sheetClipped(s){if(clipped(s))return true;return qa(s,'[data-clip]').some(clipped)}
+function capture(doc){
+  var tpl=q(doc,'.sheet.flow');if(!tpl)return null;
+  var table=q(tpl,'table.sched');
+  var blank=tpl.cloneNode(true);q(blank,'.flow-body').innerHTML='';
+  var m={blank:blank.outerHTML,h:{s:tpl.dataset.hSched,sc:tpl.dataset.hSchedCont,p:tpl.dataset.hPol,pc:tpl.dataset.hPolCont},
+    thead:table?q(table,'colgroup').outerHTML+q(table,'thead').outerHTML:'',tcls:table?table.className:'',rows:table?qa(table,'tbody tr'):[],pols:qa(tpl,'.pols > *')};
+  tpl.remove();return m;
+}
+function part(cls,head){var p=document.createElement('div');p.className='part '+cls;var h=document.createElement('h2');h.textContent=head;p.appendChild(h);return p}
+function build(doc,m){
+  qa(doc,'.sheet.flow').forEach(function(s){s.remove()});
+  var bad=false,cur,tb,pp,pg,polPlaced=0;
+  function sheet(){doc.insertAdjacentHTML('beforeend',m.blank);cur=doc.lastElementChild;cur.body=q(cur,'.flow-body')}
+  function startSched(cont){var p=part('sched',cont?m.h.sc:m.h.s);p.insertAdjacentHTML('beforeend','<table class="'+m.tcls+'">'+m.thead+'<tbody></tbody></table>');cur.body.appendChild(p);tb=q(p,'tbody')}
+  function startPol(cont){pp=part('pol',cont?m.h.pc:m.h.p);pg=document.createElement('div');pg.className='pols';pp.appendChild(pg);cur.body.appendChild(pp)}
+  sheet();
+  if(m.rows.length){
+    startSched(false);
+    m.rows.forEach(function(r){
+      var row=r.cloneNode(true);tb.appendChild(row);
+      if(clipped(cur.body)){
+        if(tb.children.length>1){tb.removeChild(row);sheet();startSched(true);tb.appendChild(row);if(clipped(cur.body))bad=true}
+        else bad=true;
+      }
+    });
+  }
+  if(m.pols.length){
+    startPol(false);
+    m.pols.forEach(function(p){
+      var el=p.cloneNode(true);pg.appendChild(el);
+      if(clipped(cur.body)){
+        pg.removeChild(el);
+        var first=polPlaced===0;
+        if(first&&cur.body.children.length>1){pp.remove();sheet();startPol(false)}
+        else if(!first){sheet();startPol(true)}
+        pg.appendChild(el);
+        if(clipped(cur.body))bad=true;
+      }
+      polPlaced++;
+    });
+  }
+  return bad;
+}
+function shrink(s){
+  var k=1;s.style.setProperty('--scale','1');
+  if(!sheetClipped(s)&&!s.classList.contains('glance')){
+    while(k<1.2){var n=Math.round((k+0.02)*100)/100;s.style.setProperty('--scale',String(n));if(sheetClipped(s)){s.style.setProperty('--scale',String(k));break}k=n}
+  }
+  while(sheetClipped(s)&&k>0.56){k=Math.round((k-0.03)*100)/100;s.style.setProperty('--scale',String(k))}
+  s.setAttribute('data-scale',String(k));return !sheetClipped(s);
+}
+function fit(){
+  document.body.style.zoom='';
+  var bad=0,total=0;
+  qa(document,'.doc').forEach(function(doc){
+    if(!models.has(doc))models.set(doc,capture(doc));
+    qa(doc,'.sheet.cover, .sheet.glance').forEach(function(s){if(!shrink(s))bad++});
+    var m=models.get(doc);
+    if(m&&build(doc,m))bad++;
+    if(doc.hasAttribute('data-preview')){
+      var flows=qa(doc,'.sheet.flow');flows.slice(1).forEach(function(s){s.remove()});
+      qa(doc,'.sheet.glance').forEach(function(s){s.remove()});
+    }
+    var sheets=qa(doc,'.sheet');total+=sheets.length;
+    sheets.forEach(function(s,i){var p=q(s,'.pg');if(p)p.textContent=doc.dataset.page+' '+(i+1)+' '+doc.dataset.of+' '+sheets.length});
+    qa(doc,'.sheet.flow').forEach(function(s){s.setAttribute('data-scale','1');if(sheetClipped(s))bad++});
+    doc.setAttribute('data-pages',String(sheets.length));
+  });
+  document.documentElement.setAttribute('data-pages',String(total));
+  document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');
+  var sh=q(document,'.sheet');
+  if(sh&&!window.matchMedia('print').matches&&!q(document,'.doc[data-preview]')){var need=sh.offsetWidth+32;if(need>innerWidth)document.body.style.zoom=String(innerWidth/need)}
+}
+fit();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+addEventListener('load',fit);addEventListener('beforeprint',fit);addEventListener('resize',function(){document.body.style.zoom='';fit()});
+})();</script>
+</body>
+</html>

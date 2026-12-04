@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CER 210 · Wheel Throwing I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+<style>
+@page{size:215.9mm 279.4mm;margin:0}
+:root{--w:215.9mm;--h:279.4mm;--k:1.0281}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;padding:36px 16px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.doc{display:flex;flex-direction:column;align-items:center;gap:30px}
+.sheet{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * var(--fs, 9.4) * 1pt);line-height:1.42;overflow-wrap:anywhere;
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.18)}
+.sheet h1,.sheet h2,.sheet p,.sheet ul,.sheet ol,.sheet dl{margin:0}
+.sheet ul,.sheet ol{list-style:none}
+.hd{flex:none}
+.cols{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.main,.side{min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.main{justify-content:space-between}
+.blk{min-width:0}
+.blk p+p,.blk p+ul,.blk ul+p,.blk p+ol{margin-top:.6em}
+.blk dd{min-width:0;margin:0 0 .5em}
+.blk dd:last-child{margin-bottom:0}
+.ft{flex:none;display:flex;justify-content:space-between;gap:1em;align-items:baseline}
+.flow-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.flow-body .part+.part{margin-top:1.3em}
+.running{flex:none;display:flex;justify-content:space-between;gap:1em}
+.bar{display:flex;overflow:hidden}
+.seg{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap;color:var(--bar-ink,#fff);font-weight:700}
+.seg:nth-child(6n+1),.legend li:nth-child(6n+1) .sw{background:var(--c1)}
+.seg:nth-child(6n+2),.legend li:nth-child(6n+2) .sw{background:var(--c2)}
+.seg:nth-child(6n+3),.legend li:nth-child(6n+3) .sw{background:var(--c3)}
+.seg:nth-child(6n+4),.legend li:nth-child(6n+4) .sw{background:var(--c4)}
+.seg:nth-child(6n+5),.legend li:nth-child(6n+5) .sw{background:var(--c5)}
+.seg:nth-child(6n+6),.legend li:nth-child(6n+6) .sw{background:var(--c6)}
+.legend{display:grid;gap:.28em 1.2em}
+.legend li{display:grid;grid-template-columns:auto 1fr auto;column-gap:.6em;align-items:baseline;align-content:start}
+.legend .sw{width:.8em;height:.8em;align-self:start;margin-top:.3em;display:block}
+.legend .det{grid-column:2 / 4;color:var(--muted);font-size:.88em}
+.kd li{display:grid;grid-template-columns:3.2em 1fr;column-gap:.7em;align-items:center}
+.kd time{white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1}
+.kd .lb{min-width:0}
+.kd .wd{display:block;color:var(--muted);font-size:.86em}
+table.sched{width:100%;border-collapse:collapse;table-layout:fixed}
+table.sched th,table.sched td{text-align:start;vertical-align:top;font-weight:inherit}
+table.sched col.c-wk{width:9%}
+table.sched col.c-dt{width:10%}
+table.sched col.c-tp{width:32%}
+table.sched col.c-rd{width:29%}
+table.sched col.c-du{width:22%}
+table.sched.nodates col.c-tp{width:40%}
+table.sched.nord col.c-tp{width:46%}
+table.sched.nodue col.c-rd{width:42%}
+table.sched.nodates.nord col.c-tp{width:70%}
+table.sched li+li{margin-top:.22em}
+table.sched .dd{display:block;color:var(--muted);font-size:.9em}
+.pols{display:grid;grid-template-columns:1fr 1fr;gap:1em 1.8em}
+.pols article{min-width:0}
+.pols h3{margin:0 0 .25em;font-size:1em}
+.pols p+p{margin-top:.4em}
+.wk-list li{display:grid;grid-template-columns:2.2em 1fr auto;column-gap:.5em;align-items:baseline}
+.wk-list .dt{color:var(--muted);font-size:.9em;white-space:nowrap}
+.g-grid{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.g-grid>*{min-height:0;overflow:hidden}
+.g-right>.blk+.blk{margin-top:1.5em}
+.glance .wk-list.cols2{column-count:2;column-gap:1.6em}
+.glance .wk-list.cols2 li{break-inside:avoid}
+.glance .wk-list .tp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.glance .legend .det{display:none}
+html[dir=rtl] .sheet *{letter-spacing:normal !important;text-transform:none !important}
+.doc[data-preview]{zoom:.5;flex-direction:row;align-items:flex-start;gap:18px}
+.preview-row{display:flex;flex-wrap:wrap;gap:44px;justify-content:center;align-items:flex-start}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--w)}
+  body{background:none;padding:0;min-height:0;zoom:1 !important}
+  .doc{display:block}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always}
+  .doc>.sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-grid{--ink:#0a0a0a;--paper:#fff;--muted:#5d5d5d;--rule:#0a0a0a;--accent:#2427ff;--hl:#ffe600;--fs:9.2;--bar-ink:#fff;
+  --c1:#2427ff;--c2:#0a0a0a;--c3:#e5331b;--c4:#0b7a55;--c5:#7a2cff;--c6:#c26a00}
+.theme-grid .sheet{background:var(--paper);color:var(--ink);font-family:"Archivo","Noto Sans Arabic",Helvetica,Arial,sans-serif;padding:0}
+.theme-grid .hd{padding:calc(var(--k)*13mm) calc(var(--k)*13mm) calc(var(--k)*6mm);border-bottom:calc(var(--k)*1.4mm) solid var(--ink);position:relative}
+.theme-grid .hd::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:calc(var(--k)*5mm);background:var(--accent)}
+.theme-grid .hd{padding-top:calc(var(--k)*17mm)}
+.theme-grid .kick{display:flex;gap:.6em;margin-bottom:1.1em;font:700 .8em/1 "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em}
+.theme-grid .kick span{border:1.3pt solid var(--ink);padding:.5em .7em .45em}
+.theme-grid .kick .code{background:var(--ink);color:#fff}
+.theme-grid h1{font-family:"Archivo",Helvetica,sans-serif;font-weight:900;font-stretch:72%;font-size:4.7em;line-height:.9;letter-spacing:-.015em;text-transform:uppercase;text-wrap:balance}
+.theme-grid .inst{margin-top:1em;font:500 .85em/1.2 "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.04em}
+.theme-grid .badge{position:absolute;inset-block-start:calc(var(--k)*9mm);inset-inline-end:calc(var(--k)*13mm);background:var(--hl);color:var(--ink);font:700 .8em/1 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;padding:.6em .8em;border:1.3pt solid var(--ink)}
+.theme-grid .cols{grid-template-columns:minmax(0,1fr) calc(var(--k)*62mm)}
+.theme-grid .main{padding:calc(var(--k)*7mm) calc(var(--k)*9mm) calc(var(--k)*4mm) calc(var(--k)*13mm);gap:1.5em}
+.theme-grid .side{background:var(--hl);border-inline-start:calc(var(--k)*1.4mm) solid var(--ink);padding:calc(var(--k)*7mm) calc(var(--k)*8mm) calc(var(--k)*4mm);gap:1.3em}
+.theme-grid .blk h2,.theme-grid .part h2{font:700 .78em/1 "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.9em;display:flex;align-items:center;gap:.7em}
+.theme-grid .blk h2::after,.theme-grid .part h2::after{content:"";flex:1;height:1.3pt;background:var(--ink)}
+.theme-grid .prose{font-size:1.04em;line-height:1.45}
+.theme-grid .outcomes ol{counter-reset:o}
+.theme-grid .outcomes li{counter-increment:o;position:relative;padding:.5em 0;padding-inline-start:2.9em;border-top:.8pt solid var(--ink);line-height:1.35}
+.theme-grid .outcomes li:last-child{border-bottom:.8pt solid var(--ink)}
+.theme-grid .outcomes li::before{content:counter(o,decimal-leading-zero);position:absolute;inset-inline-start:0;top:.62em;font:700 .86em/1.6 "JetBrains Mono",monospace;color:var(--accent)}.theme-grid .bar{height:calc(var(--k)*11mm);border:1.5pt solid var(--ink);margin-bottom:1em}
+.theme-grid .seg{font:800 1.12em/1 "Archivo",sans-serif;font-stretch:80%}
+.theme-grid .legend{grid-template-columns:1fr 1fr;row-gap:.5em}
+.theme-grid .legend .sw{width:.9em;height:.9em;border:1pt solid var(--ink)}
+.theme-grid .legend .nm{font-weight:700;text-transform:uppercase;font-size:.88em;letter-spacing:.02em}
+.theme-grid .legend .pc{font:700 .86em/1 "JetBrains Mono",monospace}
+.theme-grid .who .nm{font:900 1.55em/1 "Archivo",sans-serif;font-stretch:78%;text-transform:uppercase}
+.theme-grid .who .role{margin-top:.3em;font-size:.9em}
+.theme-grid .who dl,.theme-grid .meets dl{margin-top:.8em;row-gap:.5em;font-size:.95em}
+.theme-grid dt{font:700 .68em/1.6"JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em}
+.theme-grid .meets dd.wide{font-weight:700;font-size:1.05em}
+.theme-grid .kd{display:grid;gap:.55em}
+.theme-grid .kd time{width:3.1em;background:var(--ink);color:#fff;padding:.4em 0 .35em}
+.theme-grid .kd .mo{font:700 .6em/1 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--hl)}
+.theme-grid .kd .dy{font:900 1.5em/1 "Archivo",sans-serif;font-stretch:80%}
+.theme-grid .kd .lb{font-weight:600;line-height:1.25}
+.theme-grid .kd .wd{font:500 .72em/1.4 "JetBrains Mono",monospace;color:var(--ink);text-transform:uppercase}
+.theme-grid .more{margin-top:.7em;font:500 .78em/1.3 "JetBrains Mono",monospace}
+.theme-grid .mats li{padding-inline-start:1.2em;position:relative;line-height:1.3}
+.theme-grid .mats li+li{margin-top:.4em}
+.theme-grid .mats li::before{content:"";position:absolute;inset-inline-start:0;top:.42em;width:.6em;height:.6em;background:var(--ink)}
+.theme-grid .ft{padding:calc(var(--k)*3.2mm) calc(var(--k)*13mm);background:var(--ink);color:#fff;font:500 .78em/1 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em}
+.theme-grid .running{padding:calc(var(--k)*8mm) calc(var(--k)*13mm) calc(var(--k)*3.5mm);font:700 .78em/1 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;border-bottom:calc(var(--k)*1.4mm) solid var(--ink);border-top:calc(var(--k)*5mm) solid var(--accent);padding-top:calc(var(--k)*4mm)}
+.theme-grid .flow-body{padding:calc(var(--k)*7mm) calc(var(--k)*13mm) calc(var(--k)*4mm)}
+.theme-grid table.sched{border:1.5pt solid var(--ink)}
+.theme-grid table.sched thead th{background:var(--ink);color:#fff;font:700 .72em/1 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.08em;padding:.9em .8em .8em}
+.theme-grid table.sched tbody th,.theme-grid table.sched tbody td{padding:.7em .8em;border-top:.8pt solid var(--ink)}
+.theme-grid table.sched td+td,.theme-grid table.sched th+td,.theme-grid table.sched thead th+th{border-inline-start:.8pt solid var(--ink)}
+.theme-grid table.sched .c-wk{text-align:center}
+.theme-grid table.sched .n{font:900 1.7em/1 "Archivo",sans-serif;font-stretch:75%;color:var(--accent)}
+.theme-grid table.sched .tp{font-weight:700;line-height:1.25}
+.theme-grid table.sched .c-dt{font:500 .85em/1.3 "JetBrains Mono",monospace;white-space:nowrap}
+.theme-grid table.sched .c-rd{font-size:.94em}
+.theme-grid table.sched .c-du .it{font-weight:600}
+.theme-grid table.sched .c-du .key .it{background:var(--hl);padding:0 .25em;box-shadow:0 0 0 .1em var(--hl)}
+.theme-grid table.sched .dd{font:500 .8em/1.4 "JetBrains Mono",monospace;margin-top:.15em}
+.theme-grid table.sched tr.brk td{background:repeating-linear-gradient(135deg,#fff,#fff .45em,#e9e9e9 .45em,#e9e9e9 .9em);font-weight:700;text-transform:uppercase;font-size:.88em;letter-spacing:.04em}
+.theme-grid .pols{gap:1.2em 1.6em}
+.theme-grid .pols article{border-top:2.4pt solid var(--ink);padding-top:.55em}
+.theme-grid .pols h3{font:700 .8em/1.2 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.5em}
+.theme-grid .g-grid{grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}
+.theme-grid .g-left{padding:calc(var(--k)*6mm) calc(var(--k)*8mm) calc(var(--k)*3mm) calc(var(--k)*13mm);display:flex;flex-direction:column;gap:1.25em}
+.theme-grid .g-right{background:var(--hl);border-inline-start:calc(var(--k)*1.4mm) solid var(--ink);padding:calc(var(--k)*6mm) calc(var(--k)*13mm) calc(var(--k)*3mm) calc(var(--k)*8mm)}
+.theme-grid .wk-list li{padding:.4em 0;border-top:.8pt solid var(--ink)}
+.theme-grid .wk-list .n{font:900 1.1em/1 "Archivo",sans-serif;font-stretch:75%;color:var(--accent)}
+.theme-grid .wk-list .tp{font-weight:600}
+.theme-grid .wk-list .dt{font:500 .8em/1.3 "JetBrains Mono",monospace;color:var(--ink)}
+
+</style>
+</head>
+<body>
+<div class="doc theme-grid" data-page="Page" data-of="of"><section class="sheet glance"><header class="hd"><p class="kick"><span class="code" dir="auto">CER 210</span><span class="term" dir="auto">Spring 2028</span></p><h1 dir="auto">Wheel Throwing I</h1><p class="inst" dir="auto">Tidewater School of Art and Design</p><span class="orn" aria-hidden="true"></span><span class="badge">At a glance</span></header><div class="g-grid"><div class="g-left" data-clip><section class="blk who"><h2>Instructor</h2><p class="nm" dir="auto">Idris Kallio</p><p class="role" dir="auto">Studio Lecturer, Ceramics</p><dl><dt>Email</dt><dd dir="auto">ikallio@example.edu</dd><dt>Office</dt><dd dir="auto">Ceramics studio, ground floor</dd><dt>Office hours</dt><dd dir="auto">Wednesday, 12:00 to 14:00</dd></dl></section><section class="blk meets"><h2>Meets</h2><dl><dd class="wide" dir="auto">Tuesday and Thursday, 13:00 to 16:50, Ceramics studio</dd><dt>Credits</dt><dd dir="auto">3 credits</dd><dt>Prerequisites</dt><dd dir="auto">None. Beginners are welcome.</dd></dl></section><section class="blk grading"><h2>How you are graded</h2><div class="bar" role="img" aria-label="Studio practice 20%, Technical projects 35%, Sketchbook 10%, Critiques 15%, Final portfolio 20%"><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span><span class="seg" style="flex:35 1 0%"><span class="v">35</span></span><span class="seg" style="flex:10 1 0%"><span class="v">10</span></span><span class="seg" style="flex:15 1 0%"><span class="v">15</span></span><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span></div><ul class="legend"><li><span class="sw"></span><span class="nm" dir="auto">Studio practice</span><span class="pc">20%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Technical projects</span><span class="pc">35%</span><span class="det" dir="auto">Cylinders, bowls, lidded jar</span></li><li><span class="sw"></span><span class="nm" dir="auto">Sketchbook</span><span class="pc">10%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Critiques</span><span class="pc">15%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Final portfolio</span><span class="pc">20%</span></li></ul></section></div><div class="g-right" data-clip><section class="blk wks"><h2>Week by week</h2><ol class="wk-list"><li class=""><span class="n">1</span><span class="tp" dir="auto">Studio safety, clay and the wheel</span><span class="dt">Jan 17</span></li><li class=""><span class="n">2</span><span class="tp" dir="auto">Wedging and centring</span><span class="dt">Jan 24</span></li><li class=""><span class="n">3</span><span class="tp" dir="auto">Opening and pulling a cylinder</span><span class="dt">Jan 31</span></li><li class=""><span class="n">4</span><span class="tp" dir="auto">Trimming a foot</span><span class="dt">Feb 7</span></li><li class=""><span class="n">5</span><span class="tp" dir="auto">Bowls and curves</span><span class="dt">Feb 14</span></li><li class=""><span class="n">6</span><span class="tp" dir="auto">Glaze chemistry for beginners</span><span class="dt">Feb 21</span></li><li class=""><span class="n">7</span><span class="tp" dir="auto">Midterm critique</span><span class="dt">Feb 28</span></li><li class=""><span class="n">8</span><span class="tp" dir="auto">Handles and spouts</span><span class="dt">Mar 6</span></li><li class=""><span class="n">9</span><span class="tp" dir="auto">Lids and galleries</span><span class="dt">Mar 13</span></li><li class=""><span class="n">10</span><span class="tp" dir="auto">Surface, slip and carving</span><span class="dt">Mar 20</span></li><li class=""><span class="n">11</span><span class="tp" dir="auto">Glaze firing and kiln loading</span><span class="dt">Mar 27</span></li><li class=""><span class="n">12</span><span class="tp" dir="auto">Final critique and open studio</span><span class="dt">Apr 3</span></li></ol></section><section class="blk dates"><h2>Key dates</h2><ul class="kd"><li><time datetime="2028-03-02" class="cal"><span class="mo">Mar</span><span class="dy">2</span></time><span class="lb"><span dir="auto">Critique</span><span class="wd">Thu</span></span></li><li><time datetime="2028-03-30" class="cal"><span class="mo">Mar</span><span class="dy">30</span></time><span class="lb"><span dir="auto">Work ready to fire</span><span class="wd">Thu</span></span></li><li><time datetime="2028-04-06" class="cal"><span class="mo">Apr</span><span class="dy">6</span></time><span class="lb"><span dir="auto">Final portfolio</span><span class="wd">Thu</span></span></li></ul></section></div></div><footer class="ft"><span class="ft-l" dir="auto">CER 210 · Spring 2028</span><span class="pg"></span></footer></section><section class="sheet cover"><header class="hd"><p class="kick"><span class="code" dir="auto">CER 210</span><span class="term" dir="auto">Spring 2028</span></p><h1 dir="auto">Wheel Throwing I</h1><p class="inst" dir="auto">Tidewater School of Art and Design</p><span class="orn" aria-hidden="true"></span></header><div class="cols"><div class="main" data-clip><section class="blk about"><h2>About this course</h2><div class="prose"><p dir="auto">You will learn to centre clay, pull a wall, and trim a foot. Each project asks for the same thing in a new form: a cylinder, a bowl, a lidded jar. By the end you will have a small set of pots that you made, glazed and fired yourself.</p><p dir="auto">Studio time is the course. We throw together, then we look at each other&#39;s work and say what we see.</p></div></section><section class="blk outcomes"><h2>What you will learn</h2><ol><li dir="auto">Centre, open and pull a cylinder on the wheel.</li><li dir="auto">Trim a foot, and add a handle or a lid that fits.</li><li dir="auto">Mix and test a glaze, and read a firing schedule.</li><li dir="auto">Talk about your own work and a classmate&#39;s work in a critique.</li></ol></section><section class="blk grading"><h2>How you are graded</h2><div class="bar" role="img" aria-label="Studio practice 20%, Technical projects 35%, Sketchbook 10%, Critiques 15%, Final portfolio 20%"><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span><span class="seg" style="flex:35 1 0%"><span class="v">35</span></span><span class="seg" style="flex:10 1 0%"><span class="v">10</span></span><span class="seg" style="flex:15 1 0%"><span class="v">15</span></span><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span></div><ul class="legend"><li><span class="sw"></span><span class="nm" dir="auto">Studio practice</span><span class="pc">20%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Technical projects</span><span class="pc">35%</span><span class="det" dir="auto">Cylinders, bowls, lidded jar</span></li><li><span class="sw"></span><span class="nm" dir="auto">Sketchbook</span><span class="pc">10%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Critiques</span><span class="pc">15%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Final portfolio</span><span class="pc">20%</span></li></ul></section></div><aside class="side" data-clip><section class="blk who"><h2>Instructor</h2><p class="nm" dir="auto">Idris Kallio</p><p class="role" dir="auto">Studio Lecturer, Ceramics</p><dl><dt>Email</dt><dd dir="auto">ikallio@example.edu</dd><dt>Office</dt><dd dir="auto">Ceramics studio, ground floor</dd><dt>Office hours</dt><dd dir="auto">Wednesday, 12:00 to 14:00</dd></dl></section><section class="blk meets"><h2>Meets</h2><dl><dd class="wide" dir="auto">Tuesday and Thursday, 13:00 to 16:50, Ceramics studio</dd><dt>Credits</dt><dd dir="auto">3 credits</dd><dt>Prerequisites</dt><dd dir="auto">None. Beginners are welcome.</dd></dl></section><section class="blk dates"><h2>Key dates</h2><ul class="kd"><li><time datetime="2028-03-02" class="cal"><span class="mo">Mar</span><span class="dy">2</span></time><span class="lb"><span dir="auto">Critique</span><span class="wd">Thu</span></span></li><li><time datetime="2028-03-30" class="cal"><span class="mo">Mar</span><span class="dy">30</span></time><span class="lb"><span dir="auto">Work ready to fire</span><span class="wd">Thu</span></span></li><li><time datetime="2028-04-06" class="cal"><span class="mo">Apr</span><span class="dy">6</span></time><span class="lb"><span dir="auto">Final portfolio</span><span class="wd">Thu</span></span></li></ul></section><section class="blk mats"><h2>Materials</h2><ul><li dir="auto">25 lb of clay, from the studio store</li><li dir="auto">Basic tool kit, sold at the studio store</li><li dir="auto">Apron, sponge and a towel</li></ul></section></aside></div><footer class="ft"><span class="ft-l" dir="auto">CER 210 · Spring 2028</span><span class="pg"></span></footer></section><section class="sheet flow" data-h-sched="Week by week" data-h-sched-cont="Week by week, continued" data-h-pol="Course policies" data-h-pol-cont="Course policies, continued"><div class="running"><span dir="auto">CER 210 · Wheel Throwing I</span><span dir="auto">Spring 2028</span></div><div class="flow-body" data-clip><div class="part sched"><h2>Week by week</h2><table class="sched"><colgroup><col class="c-wk"><col class="c-dt"><col class="c-tp"><col class="c-rd"><col class="c-du"></colgroup><thead><tr><th scope="col">Week</th><th scope="col">Starts</th><th scope="col">Topic</th><th scope="col">Readings</th><th scope="col">Due</th></tr></thead><tbody><tr class="wk"><th class="c-wk" scope="row"><span class="n">1</span></th><td class="c-dt">Jan 17</td><td class="c-tp"><span class="tp" dir="auto">Studio safety, clay and the wheel</span></td><td class="c-rd"><ul><li dir="auto">Handout on studio rules</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">2</span></th><td class="c-dt">Jan 24</td><td class="c-tp"><span class="tp" dir="auto">Wedging and centring</span></td><td class="c-rd"><ul><li dir="auto">Handout on centring in five steps</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">3</span></th><td class="c-dt">Jan 31</td><td class="c-tp"><span class="tp" dir="auto">Opening and pulling a cylinder</span></td><td class="c-rd"></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Cylinder set</span><time class="dd" datetime="2028-02-03">Thu, Feb 3</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">4</span></th><td class="c-dt">Feb 7</td><td class="c-tp"><span class="tp" dir="auto">Trimming a foot</span></td><td class="c-rd"></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">5</span></th><td class="c-dt">Feb 14</td><td class="c-tp"><span class="tp" dir="auto">Bowls and curves</span></td><td class="c-rd"></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Bowl pair</span><time class="dd" datetime="2028-02-17">Thu, Feb 17</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">6</span></th><td class="c-dt">Feb 21</td><td class="c-tp"><span class="tp" dir="auto">Glaze chemistry for beginners</span></td><td class="c-rd"><ul><li dir="auto">Handout on glaze recipes</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Glaze test tiles</span><time class="dd" datetime="2028-02-24">Thu, Feb 24</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">7</span></th><td class="c-dt">Feb 28</td><td class="c-tp"><span class="tp" dir="auto">Midterm critique</span></td><td class="c-rd"></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Critique</span><time class="dd" datetime="2028-03-02">Thu, Mar 2</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">8</span></th><td class="c-dt">Mar 6</td><td class="c-tp"><span class="tp" dir="auto">Handles and spouts</span></td><td class="c-rd"></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">9</span></th><td class="c-dt">Mar 13</td><td class="c-tp"><span class="tp" dir="auto">Lids and galleries</span></td><td class="c-rd"></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Lidded jar</span><time class="dd" datetime="2028-03-16">Thu, Mar 16</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">10</span></th><td class="c-dt">Mar 20</td><td class="c-tp"><span class="tp" dir="auto">Surface, slip and carving</span></td><td class="c-rd"></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">11</span></th><td class="c-dt">Mar 27</td><td class="c-tp"><span class="tp" dir="auto">Glaze firing and kiln loading</span></td><td class="c-rd"></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Work ready to fire</span><time class="dd" datetime="2028-03-30">Thu, Mar 30</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">12</span></th><td class="c-dt">Apr 3</td><td class="c-tp"><span class="tp" dir="auto">Final critique and open studio</span></td><td class="c-rd"></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Final portfolio</span><time class="dd" datetime="2028-04-06">Thu, Apr 6</time></li></ul></td></tr></tbody></table></div><div class="part pol"><h2>Course policies</h2><div class="pols"><article><h3 dir="auto">Studio safety</h3><p dir="auto">Wet-clean the studio. Never sweep dry clay dust. Wear closed shoes. Ask before you use the kilns.</p></article><article><h3 dir="auto">Clay and glaze</h3><p dir="auto">Reclaim your scraps in the bucket. Label every pot with your initials before it dries. Glaze only on glaze days.</p></article><article><h3 dir="auto">Attendance</h3><p dir="auto">We learn by doing, so come to every session. Two missed sessions lower the studio practice grade. Tell me early if you are ill.</p></article><article><h3 dir="auto">Kiln schedule</h3><p dir="auto">Work must be bone dry and on the shelf by the Tuesday before a firing. Late work waits for the next load.</p></article></div></div></div><footer class="ft"><span class="ft-l" dir="auto">CER 210 · Spring 2028</span><span class="pg"></span></footer></section></div>
+<script>(function(){
+var models=new Map();
+function q(r,s){return r.querySelector(s)}
+function qa(r,s){return Array.prototype.slice.call(r.querySelectorAll(s))}
+function clipped(el){return el.scrollHeight>el.clientHeight+1}
+function sheetClipped(s){if(clipped(s))return true;return qa(s,'[data-clip]').some(clipped)}
+function capture(doc){
+  var tpl=q(doc,'.sheet.flow');if(!tpl)return null;
+  var table=q(tpl,'table.sched');
+  var blank=tpl.cloneNode(true);q(blank,'.flow-body').innerHTML='';
+  var m={blank:blank.outerHTML,h:{s:tpl.dataset.hSched,sc:tpl.dataset.hSchedCont,p:tpl.dataset.hPol,pc:tpl.dataset.hPolCont},
+    thead:table?q(table,'colgroup').outerHTML+q(table,'thead').outerHTML:'',tcls:table?table.className:'',rows:table?qa(table,'tbody tr'):[],pols:qa(tpl,'.pols > *')};
+  tpl.remove();return m;
+}
+function part(cls,head){var p=document.createElement('div');p.className='part '+cls;var h=document.createElement('h2');h.textContent=head;p.appendChild(h);return p}
+function build(doc,m){
+  qa(doc,'.sheet.flow').forEach(function(s){s.remove()});
+  var bad=false,cur,tb,pp,pg,polPlaced=0;
+  function sheet(){doc.insertAdjacentHTML('beforeend',m.blank);cur=doc.lastElementChild;cur.body=q(cur,'.flow-body')}
+  function startSched(cont){var p=part('sched',cont?m.h.sc:m.h.s);p.insertAdjacentHTML('beforeend','<table class="'+m.tcls+'">'+m.thead+'<tbody></tbody></table>');cur.body.appendChild(p);tb=q(p,'tbody')}
+  function startPol(cont){pp=part('pol',cont?m.h.pc:m.h.p);pg=document.createElement('div');pg.className='pols';pp.appendChild(pg);cur.body.appendChild(pp)}
+  sheet();
+  if(m.rows.length){
+    startSched(false);
+    m.rows.forEach(function(r){
+      var row=r.cloneNode(true);tb.appendChild(row);
+      if(clipped(cur.body)){
+        if(tb.children.length>1){tb.removeChild(row);sheet();startSched(true);tb.appendChild(row);if(clipped(cur.body))bad=true}
+        else bad=true;
+      }
+    });
+  }
+  if(m.pols.length){
+    startPol(false);
+    m.pols.forEach(function(p){
+      var el=p.cloneNode(true);pg.appendChild(el);
+      if(clipped(cur.body)){
+        pg.removeChild(el);
+        var first=polPlaced===0;
+        if(first&&cur.body.children.length>1){pp.remove();sheet();startPol(false)}
+        else if(!first){sheet();startPol(true)}
+        pg.appendChild(el);
+        if(clipped(cur.body))bad=true;
+      }
+      polPlaced++;
+    });
+  }
+  return bad;
+}
+function shrink(s){
+  var k=1;s.style.setProperty('--scale','1');
+  if(!sheetClipped(s)&&!s.classList.contains('glance')){
+    while(k<1.2){var n=Math.round((k+0.02)*100)/100;s.style.setProperty('--scale',String(n));if(sheetClipped(s)){s.style.setProperty('--scale',String(k));break}k=n}
+  }
+  while(sheetClipped(s)&&k>0.56){k=Math.round((k-0.03)*100)/100;s.style.setProperty('--scale',String(k))}
+  s.setAttribute('data-scale',String(k));return !sheetClipped(s);
+}
+function fit(){
+  document.body.style.zoom='';
+  var bad=0,total=0;
+  qa(document,'.doc').forEach(function(doc){
+    if(!models.has(doc))models.set(doc,capture(doc));
+    qa(doc,'.sheet.cover, .sheet.glance').forEach(function(s){if(!shrink(s))bad++});
+    var m=models.get(doc);
+    if(m&&build(doc,m))bad++;
+    if(doc.hasAttribute('data-preview')){
+      var flows=qa(doc,'.sheet.flow');flows.slice(1).forEach(function(s){s.remove()});
+      qa(doc,'.sheet.glance').forEach(function(s){s.remove()});
+    }
+    var sheets=qa(doc,'.sheet');total+=sheets.length;
+    sheets.forEach(function(s,i){var p=q(s,'.pg');if(p)p.textContent=doc.dataset.page+' '+(i+1)+' '+doc.dataset.of+' '+sheets.length});
+    qa(doc,'.sheet.flow').forEach(function(s){s.setAttribute('data-scale','1');if(sheetClipped(s))bad++});
+    doc.setAttribute('data-pages',String(sheets.length));
+  });
+  document.documentElement.setAttribute('data-pages',String(total));
+  document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');
+  var sh=q(document,'.sheet');
+  if(sh&&!window.matchMedia('print').matches&&!q(document,'.doc[data-preview]')){var need=sh.offsetWidth+32;if(need>innerWidth)document.body.style.zoom=String(innerWidth/need)}
+}
+fit();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+addEventListener('load',fit);addEventListener('beforeprint',fit);addEventListener('resize',function(){document.body.style.zoom='';fit()});
+})();</script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syllabus MD · Write a course outline in Markdown and get a syllabus students actually read.</title>
+<meta name="description" content="Write a course outline in Markdown and get a syllabus students actually read. An open-source agent skill and zero-dependency Node CLI with five themes and a calendar export.">
+<link rel="canonical" href="https://isatimur.github.io/syllabus-md/">
+<meta name="theme-color" content="#16332d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Syllabus MD">
+<meta property="og:description" content="Write a course outline in Markdown and get a syllabus students actually read.">
+<meta property="og:url" content="https://isatimur.github.io/syllabus-md/">
+<meta property="og:image" content="https://isatimur.github.io/syllabus-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Syllabus MD: three printed syllabus pages in different themes beside the line: Write a course outline in Markdown and get a syllabus students actually read.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Figtree:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="syllabus-md home">syllabus-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/syllabus-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Open-source agent skill</p>
+        <h1>Write a course outline in Markdown and get a syllabus students <mark>actually read.</mark></h1>
+        <p class="lede">Tell your coding agent about the course. It writes one Markdown file, checks that the grades add up to 100, and gives you a print-ready syllabus with a week-by-week table, a key-dates sidebar and a calendar file.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="#themes">See the five themes</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/syllabus-md</code></p>
+      </div>
+      <div class="fan">
+        <a class="p1" href="examples/python-bootcamp.html"><img src="shots/python-bootcamp-cover.jpg" width="1191" height="1685" alt="A Python bootcamp syllabus in the terminal theme: a dark window with a green prompt title, grading bar and key dates"></a>
+        <a class="p3" href="examples/ceramics-studio.html"><img src="shots/ceramics-studio-cover.jpg" width="1224" height="1584" alt="A ceramics studio syllabus in the grid theme: a heavy black headline, a yellow facts column and a grading bar"></a>
+        <a class="p2" href="examples/intro-statistics.html"><img src="shots/intro-statistics-cover.jpg" width="1191" height="1685" alt="An introduction to statistics syllabus in the press theme: a serif title over a double rule, outcomes, grading bar and key dates"></a>
+      </div>
+    </div>
+  </div>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2 id="how-title">From your outline to a printed page in three steps</h2>
+      <ol class="steps">
+        <li>
+          <h3>Describe the course</h3>
+          <p>Say what you teach, when it meets and what is due. The agent writes <code>course.md</code>: front matter for the details, plain Markdown for the policies. It never invents a date or a policy.</p>
+        </li>
+        <li>
+          <h3>Check and choose</h3>
+          <p><code>validate</code> catches bad dates and grading weights that do not add up to 100. <code>preview</code> shows your course in three themes side by side, so you pick by eye.</p>
+        </li>
+        <li>
+          <h3>Print and share</h3>
+          <p><code>render</code> writes one HTML file that prints on A4 or US Letter. <code>ics</code> writes every due date to a calendar file your students can import.</p>
+        </li>
+      </ol>
+      <figure class="preview-win">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="crop"><img src="shots/preview.jpg" width="2202" height="2801" loading="lazy" alt="The preview step: the same statistics course in the press, grid and friendly themes, each as a cover page and a schedule page"></div>
+        <figcaption>The real output of <code>syllabus-md preview</code>: one course, three themes, cover and schedule page for each.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="feat-title">
+    <div class="wrap features">
+      <a href="examples/intro-statistics.html"><img class="shot" src="shots/intro-statistics-schedule.jpg" width="1191" height="1686" loading="lazy" alt="The week-by-week schedule page of the statistics syllabus: a table of 14 weeks with topics, readings and due items, then course policies"></a>
+      <div>
+        <p class="kicker">What is on the page</p>
+        <h2 id="feat-title">A table students can scan</h2>
+        <ul class="facts">
+          <li><b>Week by week.</b> Topic, readings and due items on one row. The header repeats on every page.</li>
+          <li><b>A grading bar.</b> The parts are drawn to scale, and <code>validate</code> refuses weights that do not add up to 100.</li>
+          <li><b>Key dates in the sidebar.</b> Mark the dates that matter. The rest stay in the table.</li>
+          <li><b>One-page summary.</b> Add <code>--glance</code> for a page students can pin to the wall.</li>
+          <li><b>Any language.</b> Arabic and Hebrew set right to left. Dates and labels follow the course language.</li>
+        </ul>
+        <div class="ics">
+          <p class="ics-label">syllabus-md ics → due-dates.ics</p>
+          <pre>BEGIN:VEVENT
+UID:stat-101-2027-09-24-problem-set-1@syllabus-md.example
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Problem set 1 (STAT 101)
+DESCRIPTION:Introduction to Statistics\nWeek 3: Pictures of data
+END:VEVENT</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="kicker">Five themes</p>
+      <h2 id="themes-title">Five schools, five voices</h2>
+      <p class="section-lede">Each theme has its own type, layout and table. Every image is real engine output. Open one to see the whole syllabus.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/intro-statistics.html"><img src="shots/intro-statistics-cover.jpg" width="1191" height="1685" loading="lazy" alt="Press theme: Caslon title, book serif text and an oxblood accent"></a>
+          <figcaption><b>Press</b> University press. Caslon, hairlines, oxblood. <code>press</code></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/ceramics-studio.html"><img src="shots/ceramics-studio-cover.jpg" width="1224" height="1584" loading="lazy" alt="Grid theme: a heavy condensed headline, black rules and a yellow facts column"></a>
+          <figcaption><b>Grid</b> Design-school grid. Loud, exact, ruled. <code>grid</code></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/arabic-for-beginners.html"><img src="shots/arabic-for-beginners-cover.jpg" width="1191" height="1685" loading="lazy" alt="Friendly theme, right to left: an Arabic course with a teal banner and soft cards"></a>
+          <figcaption><b>Friendly</b> Community college. Rounded, warm, any script. <code>friendly</code></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/python-bootcamp.html"><img src="shots/python-bootcamp-cover.jpg" width="1191" height="1685" loading="lazy" alt="Terminal theme: a dark window with a green prompt and monospace text"></a>
+          <figcaption><b>Terminal</b> Bootcamp. Dark window, prompts, mono. <code>terminal</code></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/choir-and-theory.html"><img src="shots/choir-and-theory-cover.jpg" width="1191" height="1685" loading="lazy" alt="Conservatory theme: an italic Garamond title, gold hairlines and a band of facts"></a>
+          <figcaption><b>Conservatory</b> Arts school. Italic, gold, hushed. <code>conservatory</code></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="kicker">Install</p>
+      <h2 id="install-title">Three ways in</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre>/plugin marketplace add isatimur/syllabus-md
+/plugin install syllabus-md@syllabus-md</pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre>npx skills add isatimur/syllabus-md</pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre>npx github:isatimur/syllabus-md render course.md --out syllabus.html</pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export needs Playwright; you can also print from the browser.</p>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="kicker">Examples</p>
+      <h2 id="examples-title">Five invented courses</h2>
+      <p class="section-lede">Every person and school here is made up. Open a page, print it, or import its calendar file.</p>
+      <ul class="ex">
+        <li><div class="t">Introduction to Statistics<span>A 14-week lecture course with a reading week.</span></div><span class="chip">press</span><div class="links"><a href="examples/intro-statistics.html">Open</a><a href="examples/intro-statistics.ics">Calendar</a></div></li>
+        <li><div class="t">Wheel Throwing I<span>A ceramics studio, with an at-a-glance page.</span></div><span class="chip">grid</span><div class="links"><a href="examples/ceramics-studio.html">Open</a><a href="examples/ceramics-studio.ics">Calendar</a></div></li>
+        <li><div class="t">Python Foundations Bootcamp<span>Eight weeks, a project for each week.</span></div><span class="chip">terminal</span><div class="links"><a href="examples/python-bootcamp.html">Open</a><a href="examples/python-bootcamp.ics">Calendar</a></div></li>
+        <li><div class="t">Arabic for Beginners<span>An evening class, written right to left.</span></div><span class="chip">friendly</span><div class="links"><a href="examples/arabic-for-beginners.html">Open</a><a href="examples/arabic-for-beginners.ics">Calendar</a></div></li>
+        <li><div class="t">Choral Musicianship and Theory<span>A choir and a theory class in one term.</span></div><span class="chip">conservatory</span><div class="links"><a href="examples/choir-and-theory.html">Open</a><a href="examples/choir-and-theory.ics">Calendar</a></div></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">syllabus-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/syllabus-md">Source on GitHub</a>.</p>
+    <p>More agent skills:</p>
+    <ul class="more-skills">
+      <li><a href="https://github.com/isatimur/presentation-md">presentation-md</a></li>
+      <li><a href="https://github.com/isatimur/menu-md">menu-md</a></li>
+      <li><a href="https://github.com/isatimur/invoice-md">invoice-md</a></li>
+      <li><a href="https://github.com/isatimur/certificate-md">certificate-md</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

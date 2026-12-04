@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "syllabus-md",
+  "displayName": "Syllabus MD",
+  "version": "0.1.0",
+  "description": "Write a course outline in Markdown and get a syllabus students actually read. A print-ready HTML syllabus with five themes, plus a calendar file of due dates. Install: /plugin marketplace add isatimur/syllabus-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/syllabus-md/",
+  "repository": "https://github.com/isatimur/syllabus-md",
+  "license": "MIT",
+  "keywords": ["syllabus", "education", "markdown", "ics", "agent-skill", "claude-code", "claude-skill"]
+}

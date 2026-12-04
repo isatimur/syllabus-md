@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//syllabus-md//syllabus-md//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MUS 120 Choral Musicianship and Theory
+BEGIN:VEVENT
+UID:mus-120-2028-01-27-intervals-worksheet@syllabus-md.example
+DTSTAMP:20280127T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Intervals worksheet (MUS 120)
+DESCRIPTION:Choral Musicianship and Theory\nWeek 3: Intervals by eye and by
+  ear
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mus-120-2028-02-10-sight-singing-check-1@syllabus-md.example
+DTSTAMP:20280210T000000Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Sight-singing check 1 (MUS 120)
+DESCRIPTION:Choral Musicianship and Theory\nWeek 5: Cadences and phrase sha
+ pe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mus-120-2028-02-17-chorale-exercise@syllabus-md.example
+DTSTAMP:20280217T000000Z
+DTSTART;VALUE=DATE:20280217
+DTEND;VALUE=DATE:20280218
+SUMMARY:Chorale exercise (MUS 120)
+DESCRIPTION:Choral Musicianship and Theory\nWeek 6: Voice leading in four p
+ arts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mus-120-2028-03-02-written-exam@syllabus-md.example
+DTSTAMP:20280302T000000Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:Written exam (MUS 120)
+DESCRIPTION:Choral Musicianship and Theory\nWeek 8: Vowels and diction in L
+ atin and Italian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mus-120-2028-03-09-sight-singing-check-2@syllabus-md.example
+DTSTAMP:20280309T000000Z
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Sight-singing check 2 (MUS 120)
+DESCRIPTION:Choral Musicianship and Theory\nWeek 9: Dynamics\, articulation
+  and phrasing
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mus-120-2028-03-23-programme-notes@syllabus-md.example
+DTSTAMP:20280323T000000Z
+DTSTART;VALUE=DATE:20280323
+DTEND;VALUE=DATE:20280324
+SUMMARY:Programme notes (MUS 120)
+DESCRIPTION:Choral Musicianship and Theory\nWeek 11: Dress rehearsal and pr
+ ogramme notes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mus-120-2028-03-30-winter-concert@syllabus-md.example
+DTSTAMP:20280330T000000Z
+DTSTART;VALUE=DATE:20280330
+DTEND;VALUE=DATE:20280331
+SUMMARY:Winter concert (MUS 120)
+DESCRIPTION:Choral Musicianship and Theory\nWeek 12: Concert week
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

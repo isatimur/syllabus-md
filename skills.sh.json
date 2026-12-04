@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Syllabus MD",
+      "description": "Write a course outline in Markdown and get a syllabus students actually read.",
+      "skills": ["syllabus-md"]
+    }
+  ]
+}

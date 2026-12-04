@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "syllabus-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Write a course outline in Markdown and get a syllabus students actually read. Install via /plugin marketplace add isatimur/syllabus-md or npx skills add isatimur/syllabus-md.",
+  "plugins": [
+    {
+      "name": "syllabus-md",
+      "source": "./",
+      "description": "syllabus-md skill: a course outline in Markdown → validate → theme previews → a print-ready syllabus and a calendar file.",
+      "homepage": "https://isatimur.github.io/syllabus-md/",
+      "license": "MIT",
+      "keywords": ["syllabus", "education", "markdown", "agent-skill"]
+    }
+  ]
+}

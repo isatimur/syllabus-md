@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUS 120 · Choral Musicianship and Theory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--w:210mm;--h:297mm;--k:1.0000}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;padding:36px 16px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.doc{display:flex;flex-direction:column;align-items:center;gap:30px}
+.sheet{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * var(--fs, 9.4) * 1pt);line-height:1.42;overflow-wrap:anywhere;
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.18)}
+.sheet h1,.sheet h2,.sheet p,.sheet ul,.sheet ol,.sheet dl{margin:0}
+.sheet ul,.sheet ol{list-style:none}
+.hd{flex:none}
+.cols{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.main,.side{min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.main{justify-content:space-between}
+.blk{min-width:0}
+.blk p+p,.blk p+ul,.blk ul+p,.blk p+ol{margin-top:.6em}
+.blk dd{min-width:0;margin:0 0 .5em}
+.blk dd:last-child{margin-bottom:0}
+.ft{flex:none;display:flex;justify-content:space-between;gap:1em;align-items:baseline}
+.flow-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.flow-body .part+.part{margin-top:1.3em}
+.running{flex:none;display:flex;justify-content:space-between;gap:1em}
+.bar{display:flex;overflow:hidden}
+.seg{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap;color:var(--bar-ink,#fff);font-weight:700}
+.seg:nth-child(6n+1),.legend li:nth-child(6n+1) .sw{background:var(--c1)}
+.seg:nth-child(6n+2),.legend li:nth-child(6n+2) .sw{background:var(--c2)}
+.seg:nth-child(6n+3),.legend li:nth-child(6n+3) .sw{background:var(--c3)}
+.seg:nth-child(6n+4),.legend li:nth-child(6n+4) .sw{background:var(--c4)}
+.seg:nth-child(6n+5),.legend li:nth-child(6n+5) .sw{background:var(--c5)}
+.seg:nth-child(6n+6),.legend li:nth-child(6n+6) .sw{background:var(--c6)}
+.legend{display:grid;gap:.28em 1.2em}
+.legend li{display:grid;grid-template-columns:auto 1fr auto;column-gap:.6em;align-items:baseline;align-content:start}
+.legend .sw{width:.8em;height:.8em;align-self:start;margin-top:.3em;display:block}
+.legend .det{grid-column:2 / 4;color:var(--muted);font-size:.88em}
+.kd li{display:grid;grid-template-columns:3.2em 1fr;column-gap:.7em;align-items:center}
+.kd time{white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1}
+.kd .lb{min-width:0}
+.kd .wd{display:block;color:var(--muted);font-size:.86em}
+table.sched{width:100%;border-collapse:collapse;table-layout:fixed}
+table.sched th,table.sched td{text-align:start;vertical-align:top;font-weight:inherit}
+table.sched col.c-wk{width:9%}
+table.sched col.c-dt{width:10%}
+table.sched col.c-tp{width:32%}
+table.sched col.c-rd{width:29%}
+table.sched col.c-du{width:22%}
+table.sched.nodates col.c-tp{width:40%}
+table.sched.nord col.c-tp{width:46%}
+table.sched.nodue col.c-rd{width:42%}
+table.sched.nodates.nord col.c-tp{width:70%}
+table.sched li+li{margin-top:.22em}
+table.sched .dd{display:block;color:var(--muted);font-size:.9em}
+.pols{display:grid;grid-template-columns:1fr 1fr;gap:1em 1.8em}
+.pols article{min-width:0}
+.pols h3{margin:0 0 .25em;font-size:1em}
+.pols p+p{margin-top:.4em}
+.wk-list li{display:grid;grid-template-columns:2.2em 1fr auto;column-gap:.5em;align-items:baseline}
+.wk-list .dt{color:var(--muted);font-size:.9em;white-space:nowrap}
+.g-grid{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.g-grid>*{min-height:0;overflow:hidden}
+.g-right>.blk+.blk{margin-top:1.5em}
+.glance .wk-list.cols2{column-count:2;column-gap:1.6em}
+.glance .wk-list.cols2 li{break-inside:avoid}
+.glance .wk-list .tp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.glance .legend .det{display:none}
+html[dir=rtl] .sheet *{letter-spacing:normal !important;text-transform:none !important}
+.doc[data-preview]{zoom:.5;flex-direction:row;align-items:flex-start;gap:18px}
+.preview-row{display:flex;flex-wrap:wrap;gap:44px;justify-content:center;align-items:flex-start}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--w)}
+  body{background:none;padding:0;min-height:0;zoom:1 !important}
+  .doc{display:block}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always}
+  .doc>.sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-conservatory{--ink:#2b1836;--paper:#fbf9fc;--muted:#7a6a85;--rule:#e1d6c0;--accent:#7a2e4e;--gold:#a47f2a;--fs:9.6;--bar-ink:#fff;
+  --c1:#7a2e4e;--c2:#a47f2a;--c3:#3b2252;--c4:#4f6f62;--c5:#4f6489;--c6:#8c5a8f}
+.theme-conservatory .sheet{background:var(--paper);color:var(--ink);font-family:"Cormorant Garamond","Noto Naskh Arabic",Garamond,Georgia,serif;font-size:calc(var(--k) * var(--scale, 1) * var(--fs, 9.6) * 1.06pt);padding:calc(var(--k)*15mm) calc(var(--k)*18mm) calc(var(--k)*9mm);border:calc(var(--k)*3mm) solid var(--paper);outline:.6pt solid var(--gold);outline-offset:calc(var(--k)*-6.5mm)}
+.theme-conservatory .hd{text-align:center;padding-bottom:calc(var(--k)*4mm)}
+.theme-conservatory .kick{display:flex;justify-content:center;align-items:center;gap:1.4em;font:500 .7em/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1.6em}
+.theme-conservatory .kick::before,.theme-conservatory .kick::after{content:"";width:4em;height:.6pt;background:var(--gold)}
+.theme-conservatory .kick::before{order:0}
+.theme-conservatory .kick::after{order:3}
+.theme-conservatory .kick .code{order:1}
+.theme-conservatory .kick .term{order:2;color:var(--muted)}
+.theme-conservatory h1{font:italic 500 3.35em/1.02 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
+.theme-conservatory .inst{font:400 .7em/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:1.5em}
+.theme-conservatory .orn{display:block;position:relative;height:.6pt;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent);margin:calc(var(--k)*5mm) auto 0;width:78%}
+.theme-conservatory .orn::after{content:"";position:absolute;inset-inline-start:50%;top:50%;width:.6em;height:.6em;background:var(--paper);border:.9pt solid var(--gold);transform:translate(-50%,-50%) rotate(45deg)}
+.theme-conservatory .badge{display:inline-block;margin-top:1.3em;font:500 .7em/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.theme-conservatory .cols{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);row-gap:calc(var(--k)*5mm);margin-top:calc(var(--k)*3mm)}
+.theme-conservatory .side{order:-1;display:grid;grid-template-columns:1fr 1fr 1.12fr;column-gap:calc(var(--k)*8mm);row-gap:1.4em;padding-bottom:calc(var(--k)*5mm);border-bottom:.6pt solid var(--rule);overflow:visible}
+.theme-conservatory .who{grid-column:1;grid-row:1}
+.theme-conservatory .meets{grid-column:2;grid-row:1}
+.theme-conservatory .dates{grid-column:3;grid-row:1 / span 2}
+.theme-conservatory .mats{grid-column:1 / span 2;grid-row:2}
+.theme-conservatory .main{display:grid;grid-template-columns:1.12fr 1fr;column-gap:calc(var(--k)*9mm);row-gap:1.3em;align-content:space-between;grid-auto-rows:min-content}
+.theme-conservatory .about{grid-column:1}
+.theme-conservatory .outcomes{grid-column:2}
+.theme-conservatory .grading{grid-column:1 / -1;align-self:end;margin-top:.5em}
+.theme-conservatory .blk h2,.theme-conservatory .part h2{font:500 .66em/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1em;padding-bottom:.9em;border-bottom:.6pt solid var(--rule)}
+.theme-conservatory .prose{font-size:1.1em;line-height:1.38}
+.theme-conservatory .prose p:first-child::first-line{font-style:italic}
+.theme-conservatory .outcomes ol{counter-reset:o}
+.theme-conservatory .outcomes li{counter-increment:o;position:relative;padding-inline-start:1.7em;font-size:1.06em;line-height:1.28}
+.theme-conservatory .outcomes li+li{margin-top:.45em}
+.theme-conservatory .outcomes li::before{content:counter(o,lower-roman);position:absolute;inset-inline-start:0;font-style:italic;color:var(--accent);font-weight:600}
+.theme-conservatory .bar{height:calc(var(--k)*6.5mm);margin-bottom:1em;border:.6pt solid var(--gold);padding:1.2pt;gap:1.2pt}
+.theme-conservatory .seg{font:500 .72em/1 "Jost",sans-serif;letter-spacing:.08em}
+.theme-conservatory .legend{grid-template-columns:1fr 1fr 1fr;gap:.45em 1.6em}
+.theme-conservatory .legend .nm{font-size:1.06em}
+.theme-conservatory .legend .pc{font:500 .74em/1.8 "Jost",sans-serif;letter-spacing:.1em;color:var(--gold)}
+.theme-conservatory .legend .det{font-style:italic}
+.theme-conservatory .who .nm{font:italic 500 1.35em/1.1 "Cormorant Garamond",serif}
+.theme-conservatory .who .role{color:var(--muted);font-style:italic}
+.theme-conservatory .who dl,.theme-conservatory .meets dl{margin-top:.6em;row-gap:.25em;font-size:1em;line-height:1.25}
+.theme-conservatory dt{font:500 .6em/1.9 "Jost",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.theme-conservatory .meets dd.wide{font-style:italic;font-size:1.08em;line-height:1.28}
+.theme-conservatory .kd{display:grid;gap:.5em}
+.theme-conservatory .kd time{border-inline-end:.6pt solid var(--gold);padding-inline-end:.6em}
+.theme-conservatory .kd .mo{font:500 .6em/1 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.theme-conservatory .kd .dy{font:italic 500 1.5em/1.1 "Cormorant Garamond",serif;color:var(--accent)}
+.theme-conservatory .kd .lb{line-height:1.15;font-size:1.02em}
+.theme-conservatory .kd .wd{font:400 .62em/1.6 "Jost",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.theme-conservatory .more{margin-top:.6em;font-style:italic;color:var(--muted);font-size:.92em}
+.theme-conservatory .mats ul{display:grid;grid-template-columns:1fr 1fr;gap:.25em 1.6em}
+.theme-conservatory .mats li{position:relative;padding-inline-start:1.1em;line-height:1.22;font-size:1.02em}
+.theme-conservatory .mats li::before{content:"";position:absolute;inset-inline-start:.1em;top:.5em;width:.35em;height:.35em;background:var(--gold);transform:rotate(45deg)}
+.theme-conservatory .ft{margin-top:calc(var(--k)*3mm);padding-top:.8em;font:400 .62em/1 "Jost",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);border-top:.6pt solid var(--rule)}
+.theme-conservatory .running{font:400 .62em/1 "Jost",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);padding-bottom:1.2em;margin-bottom:calc(var(--k)*4mm);border-bottom:.6pt solid var(--gold)}
+.theme-conservatory table.sched thead th{font:500 .62em/1 "Jost",sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);padding:0 .9em .9em 0;border-bottom:.6pt solid var(--gold)}
+.theme-conservatory table.sched tbody th,.theme-conservatory table.sched tbody td{padding:.62em .9em .62em 0;border-bottom:.6pt solid var(--rule)}
+.theme-conservatory table.sched .n{font:italic 500 1.55em/1 "Cormorant Garamond",serif;color:var(--accent)}
+.theme-conservatory table.sched .tp{font-weight:600;font-size:1.12em;line-height:1.14}
+.theme-conservatory table.sched .c-dt{font:400 .68em/1.7 "Jost",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.theme-conservatory table.sched .c-rd{font-style:italic;font-size:1.02em;line-height:1.2;color:#4b3a58}
+.theme-conservatory table.sched .c-du li{line-height:1.15}
+.theme-conservatory table.sched .c-du .it{font-size:1.02em}
+.theme-conservatory table.sched .c-du .key .it{font-weight:700;color:var(--accent)}
+.theme-conservatory table.sched .dd{font:400 .64em/1.6 "Jost",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.theme-conservatory table.sched tr.brk td{font-style:italic;color:var(--muted);text-align:center;letter-spacing:.04em}
+.theme-conservatory .pols{gap:1.1em 2em}
+.theme-conservatory .pols h3{font:italic 600 1.12em/1.15 "Cormorant Garamond",serif;color:var(--accent);margin-bottom:.25em}
+.theme-conservatory .pols p{line-height:1.3;font-size:1.04em}
+.theme-conservatory .g-grid{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);column-gap:calc(var(--k)*9mm);margin-top:calc(var(--k)*4mm)}
+.theme-conservatory .g-left{display:flex;flex-direction:column;gap:1.25em}
+.theme-conservatory .wk-list li{padding:.34em 0;border-bottom:.6pt solid var(--rule)}
+.theme-conservatory .wk-list .n{font:italic 500 1.2em/1 "Cormorant Garamond",serif;color:var(--accent)}
+.theme-conservatory .wk-list .tp{font-size:1.05em}
+.theme-conservatory .wk-list .dt{font:400 .64em/2 "Jost",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+
+</style>
+</head>
+<body>
+<div class="doc theme-conservatory" data-page="Page" data-of="of"><section class="sheet cover"><header class="hd"><p class="kick"><span class="code" dir="auto">MUS 120</span><span class="term" dir="auto">Winter 2028</span></p><h1 dir="auto">Choral Musicianship and Theory</h1><p class="inst" dir="auto">Brightwater Conservatory of Music</p><span class="orn" aria-hidden="true"></span></header><div class="cols"><div class="main" data-clip><section class="blk about"><h2>About this course</h2><div class="prose"><p dir="auto">A choir sings best when each singer reads music with ease. This course joins the two: in rehearsal we prepare a programme, and in class we learn the theory that makes it sound clear.</p><p dir="auto">You will sight-sing, hear intervals and chords, and learn how a phrase breathes. The term ends with a concert for family and friends.</p></div></section><section class="blk outcomes"><h2>What you will learn</h2><ol><li dir="auto">Sight-sing a simple melody in treble or bass clef.</li><li dir="auto">Name intervals, triads and cadences by ear and on the page.</li><li dir="auto">Follow voice-leading rules in four-part writing.</li><li dir="auto">Shape a phrase with breath, vowel and dynamic.</li><li dir="auto">Perform your part with confidence in a concert.</li></ol></section><section class="blk grading"><h2>How you are graded</h2><div class="bar" role="img" aria-label="Rehearsal and preparation 25%, Theory assignments 20%, Sight-singing checks 20%, Written exam 15%, Concert 20%"><span class="seg" style="flex:25 1 0%"><span class="v">25</span></span><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span><span class="seg" style="flex:15 1 0%"><span class="v">15</span></span><span class="seg" style="flex:20 1 0%"><span class="v">20</span></span></div><ul class="legend"><li><span class="sw"></span><span class="nm" dir="auto">Rehearsal and preparation</span><span class="pc">25%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Theory assignments</span><span class="pc">20%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Sight-singing checks</span><span class="pc">20%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Written exam</span><span class="pc">15%</span></li><li><span class="sw"></span><span class="nm" dir="auto">Concert</span><span class="pc">20%</span></li></ul></section></div><aside class="side" data-clip><section class="blk who"><h2>Instructor</h2><p class="nm" dir="auto">Elena Voss</p><p class="role" dir="auto">Director of Choral Studies</p><dl><dt>Email</dt><dd dir="auto">evoss@example.edu</dd><dt>Office</dt><dd dir="auto">Rehearsal Hall, studio B</dd><dt>Office hours</dt><dd dir="auto">Thursday, 16:00 to 17:30</dd></dl></section><section class="blk meets"><h2>Meets</h2><dl><dd class="wide" dir="auto">Tuesday 18:30 to 20:30, Rehearsal Hall. Thursday 18:30 to 19:30, sectionals</dd><dt>Credits</dt><dd dir="auto">2 credits</dd><dt>Prerequisites</dt><dd dir="auto">Audition, or the instructor&#39;s consent</dd></dl></section><section class="blk dates"><h2>Key dates</h2><ul class="kd"><li><time datetime="2028-02-10" class="cal"><span class="mo">Feb</span><span class="dy">10</span></time><span class="lb"><span dir="auto">Sight-singing check 1</span><span class="wd">Thu</span></span></li><li><time datetime="2028-03-02" class="cal"><span class="mo">Mar</span><span class="dy">2</span></time><span class="lb"><span dir="auto">Written exam</span><span class="wd">Thu</span></span></li><li><time datetime="2028-03-09" class="cal"><span class="mo">Mar</span><span class="dy">9</span></time><span class="lb"><span dir="auto">Sight-singing check 2</span><span class="wd">Thu</span></span></li><li><time datetime="2028-03-30" class="cal"><span class="mo">Mar</span><span class="dy">30</span></time><span class="lb"><span dir="auto">Winter concert</span><span class="wd">Thu</span></span></li></ul></section><section class="blk mats"><h2>Materials</h2><ul><li dir="auto">Octavo scores, supplied by the conservatory</li><li dir="auto">A pencil and a notebook with manuscript paper</li><li dir="auto">Black concert dress, plain and comfortable</li></ul></section></aside></div><footer class="ft"><span class="ft-l" dir="auto">MUS 120 · Winter 2028</span><span class="pg"></span></footer></section><section class="sheet flow" data-h-sched="Week by week" data-h-sched-cont="Week by week, continued" data-h-pol="Course policies" data-h-pol-cont="Course policies, continued"><div class="running"><span dir="auto">MUS 120 · Choral Musicianship and Theory</span><span dir="auto">Winter 2028</span></div><div class="flow-body" data-clip><div class="part sched"><h2>Week by week</h2><table class="sched"><colgroup><col class="c-wk"><col class="c-dt"><col class="c-tp"><col class="c-rd"><col class="c-du"></colgroup><thead><tr><th scope="col">Week</th><th scope="col">Starts</th><th scope="col">Topic</th><th scope="col">Readings</th><th scope="col">Due</th></tr></thead><tbody><tr class="wk"><th class="c-wk" scope="row"><span class="n">1</span></th><td class="c-dt">Jan 10</td><td class="c-tp"><span class="tp" dir="auto">Rhythm, metre and the beat</span></td><td class="c-rd"></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">2</span></th><td class="c-dt">Jan 17</td><td class="c-tp"><span class="tp" dir="auto">Pitch, clefs and major scales</span></td><td class="c-rd"><ul><li dir="auto">Theory workbook unit 1</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">3</span></th><td class="c-dt">Jan 24</td><td class="c-tp"><span class="tp" dir="auto">Intervals by eye and by ear</span></td><td class="c-rd"><ul><li dir="auto">Theory workbook unit 2</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Intervals worksheet</span><time class="dd" datetime="2028-01-27">Thu, Jan 27</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">4</span></th><td class="c-dt">Jan 31</td><td class="c-tp"><span class="tp" dir="auto">Triads and solfège</span></td><td class="c-rd"><ul><li dir="auto">Theory workbook unit 3</li></ul></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">5</span></th><td class="c-dt">Feb 7</td><td class="c-tp"><span class="tp" dir="auto">Cadences and phrase shape</span></td><td class="c-rd"><ul><li dir="auto">Theory workbook unit 4</li></ul></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Sight-singing check 1</span><time class="dd" datetime="2028-02-10">Thu, Feb 10</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">6</span></th><td class="c-dt">Feb 14</td><td class="c-tp"><span class="tp" dir="auto">Voice leading in four parts</span></td><td class="c-rd"><ul><li dir="auto">Theory workbook unit 5</li></ul></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Chorale exercise</span><time class="dd" datetime="2028-02-17">Thu, Feb 17</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">7</span></th><td class="c-dt">Feb 21</td><td class="c-tp"><span class="tp" dir="auto">Breath, posture and tone</span></td><td class="c-rd"></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">8</span></th><td class="c-dt">Feb 28</td><td class="c-tp"><span class="tp" dir="auto">Vowels and diction in Latin and Italian</span></td><td class="c-rd"><ul><li dir="auto">Diction handout</li></ul></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Written exam</span><time class="dd" datetime="2028-03-02">Thu, Mar 2</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">9</span></th><td class="c-dt">Mar 6</td><td class="c-tp"><span class="tp" dir="auto">Dynamics, articulation and phrasing</span></td><td class="c-rd"></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Sight-singing check 2</span><time class="dd" datetime="2028-03-09">Thu, Mar 9</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">10</span></th><td class="c-dt">Mar 13</td><td class="c-tp"><span class="tp" dir="auto">Reading the conductor</span></td><td class="c-rd"></td><td class="c-du"></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">11</span></th><td class="c-dt">Mar 20</td><td class="c-tp"><span class="tp" dir="auto">Dress rehearsal and programme notes</span></td><td class="c-rd"></td><td class="c-du"><ul><li class=""><span class="it" dir="auto">Programme notes</span><time class="dd" datetime="2028-03-23">Thu, Mar 23</time></li></ul></td></tr><tr class="wk"><th class="c-wk" scope="row"><span class="n">12</span></th><td class="c-dt">Mar 27</td><td class="c-tp"><span class="tp" dir="auto">Concert week</span></td><td class="c-rd"></td><td class="c-du"><ul><li class="key"><span class="it" dir="auto">Winter concert</span><time class="dd" datetime="2028-03-30">Thu, Mar 30</time></li></ul></td></tr></tbody></table></div><div class="part pol"><h2>Course policies</h2><div class="pols"><article><h3 dir="auto">Attendance and call times</h3><p dir="auto">A choir cannot rehearse without its singers. Arrive ten minutes early, warmed up and with a pencil. Tell me early if you must miss a session.</p></article><article><h3 dir="auto">Care of the voice</h3><p dir="auto">Drink water, rest when you are ill, and never sing through pain. If your voice is tired, mark your score and listen with care.</p></article><article><h3 dir="auto">Concert dress</h3><p dir="auto">Wear black, plain and comfortable. Choose shoes you can stand in for an hour. No strong scents on concert night.</p></article></div></div></div><footer class="ft"><span class="ft-l" dir="auto">MUS 120 · Winter 2028</span><span class="pg"></span></footer></section></div>
+<script>(function(){
+var models=new Map();
+function q(r,s){return r.querySelector(s)}
+function qa(r,s){return Array.prototype.slice.call(r.querySelectorAll(s))}
+function clipped(el){return el.scrollHeight>el.clientHeight+1}
+function sheetClipped(s){if(clipped(s))return true;return qa(s,'[data-clip]').some(clipped)}
+function capture(doc){
+  var tpl=q(doc,'.sheet.flow');if(!tpl)return null;
+  var table=q(tpl,'table.sched');
+  var blank=tpl.cloneNode(true);q(blank,'.flow-body').innerHTML='';
+  var m={blank:blank.outerHTML,h:{s:tpl.dataset.hSched,sc:tpl.dataset.hSchedCont,p:tpl.dataset.hPol,pc:tpl.dataset.hPolCont},
+    thead:table?q(table,'colgroup').outerHTML+q(table,'thead').outerHTML:'',tcls:table?table.className:'',rows:table?qa(table,'tbody tr'):[],pols:qa(tpl,'.pols > *')};
+  tpl.remove();return m;
+}
+function part(cls,head){var p=document.createElement('div');p.className='part '+cls;var h=document.createElement('h2');h.textContent=head;p.appendChild(h);return p}
+function build(doc,m){
+  qa(doc,'.sheet.flow').forEach(function(s){s.remove()});
+  var bad=false,cur,tb,pp,pg,polPlaced=0;
+  function sheet(){doc.insertAdjacentHTML('beforeend',m.blank);cur=doc.lastElementChild;cur.body=q(cur,'.flow-body')}
+  function startSched(cont){var p=part('sched',cont?m.h.sc:m.h.s);p.insertAdjacentHTML('beforeend','<table class="'+m.tcls+'">'+m.thead+'<tbody></tbody></table>');cur.body.appendChild(p);tb=q(p,'tbody')}
+  function startPol(cont){pp=part('pol',cont?m.h.pc:m.h.p);pg=document.createElement('div');pg.className='pols';pp.appendChild(pg);cur.body.appendChild(pp)}
+  sheet();
+  if(m.rows.length){
+    startSched(false);
+    m.rows.forEach(function(r){
+      var row=r.cloneNode(true);tb.appendChild(row);
+      if(clipped(cur.body)){
+        if(tb.children.length>1){tb.removeChild(row);sheet();startSched(true);tb.appendChild(row);if(clipped(cur.body))bad=true}
+        else bad=true;
+      }
+    });
+  }
+  if(m.pols.length){
+    startPol(false);
+    m.pols.forEach(function(p){
+      var el=p.cloneNode(true);pg.appendChild(el);
+      if(clipped(cur.body)){
+        pg.removeChild(el);
+        var first=polPlaced===0;
+        if(first&&cur.body.children.length>1){pp.remove();sheet();startPol(false)}
+        else if(!first){sheet();startPol(true)}
+        pg.appendChild(el);
+        if(clipped(cur.body))bad=true;
+      }
+      polPlaced++;
+    });
+  }
+  return bad;
+}
+function shrink(s){
+  var k=1;s.style.setProperty('--scale','1');
+  if(!sheetClipped(s)&&!s.classList.contains('glance')){
+    while(k<1.2){var n=Math.round((k+0.02)*100)/100;s.style.setProperty('--scale',String(n));if(sheetClipped(s)){s.style.setProperty('--scale',String(k));break}k=n}
+  }
+  while(sheetClipped(s)&&k>0.56){k=Math.round((k-0.03)*100)/100;s.style.setProperty('--scale',String(k))}
+  s.setAttribute('data-scale',String(k));return !sheetClipped(s);
+}
+function fit(){
+  document.body.style.zoom='';
+  var bad=0,total=0;
+  qa(document,'.doc').forEach(function(doc){
+    if(!models.has(doc))models.set(doc,capture(doc));
+    qa(doc,'.sheet.cover, .sheet.glance').forEach(function(s){if(!shrink(s))bad++});
+    var m=models.get(doc);
+    if(m&&build(doc,m))bad++;
+    if(doc.hasAttribute('data-preview')){
+      var flows=qa(doc,'.sheet.flow');flows.slice(1).forEach(function(s){s.remove()});
+      qa(doc,'.sheet.glance').forEach(function(s){s.remove()});
+    }
+    var sheets=qa(doc,'.sheet');total+=sheets.length;
+    sheets.forEach(function(s,i){var p=q(s,'.pg');if(p)p.textContent=doc.dataset.page+' '+(i+1)+' '+doc.dataset.of+' '+sheets.length});
+    qa(doc,'.sheet.flow').forEach(function(s){s.setAttribute('data-scale','1');if(sheetClipped(s))bad++});
+    doc.setAttribute('data-pages',String(sheets.length));
+  });
+  document.documentElement.setAttribute('data-pages',String(total));
+  document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');
+  var sh=q(document,'.sheet');
+  if(sh&&!window.matchMedia('print').matches&&!q(document,'.doc[data-preview]')){var need=sh.offsetWidth+32;if(need>innerWidth)document.body.style.zoom=String(innerWidth/need)}
+}
+fit();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+addEventListener('load',fit);addEventListener('beforeprint',fit);addEventListener('resize',function(){document.body.style.zoom='';fit()});
+})();</script>
+</body>
+</html>
