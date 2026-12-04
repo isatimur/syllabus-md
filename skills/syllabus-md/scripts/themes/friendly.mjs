@@ -3,6 +3,8 @@
 
 export default {
   id: 'friendly',
+  // The cover puts Materials under the grading card, so both columns end near the same height.
+  materialsInMain: true,
   label: 'Community college',
   mood: 'Rounded type, a teal banner, soft cards and sunny date pills. Welcoming, clear, never stiff.',
   fonts: ['Fredoka:wght@500;600;700', 'Nunito:ital,wght@0,400;0,600;0,800;1,400', 'Noto+Sans+Arabic:wght@400;600;700'],
